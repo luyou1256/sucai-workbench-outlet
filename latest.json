@@ -1,7 +1,7 @@
 {
- "version": "0.13.2",
- "released": "2026-12-30",
- "notes": "全局图片水印改为只作用于今后新出图商品：保存设置不再对已出图宝贝重烧水印，已出图宝贝锁定初始水印快照（重跑生成也不变），单个宝贝仍可在编辑页独立覆盖；编辑页「图片水印」面板改为可展开收起、默认收起并显示摘要。",
+ "version": "0.13.3",
+ "released": "2026-12-31",
+ "notes": "主图视频模板逻辑重做：1:1背景图+上方提醒文字+中间原比例视频+下方提供内容与分辨率两行文字（不再裁成方形小窗）；自动识别并裁掉原视频自带白边（可微调），AI截图识别3处文字自动预填可修改；4套新设计模板（红金/暖阳/森绿/深海）。",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -28,22 +28,22 @@
    "repo": "releases/v0.13.2/files/app/app.js"
   },
   "app/index.html": {
-   "sha256": "ea99d374633d3ce12927f98a25a407cc79d659da738d85d528b8591e118a9be9",
+   "sha256": "0fc0f9a6b246c9c5a2dc155589ccfd912e9b0ec5c3d7958fd14e3f0c703947b9",
    "size": 19850,
    "enc": "text",
-   "repo": "releases/v0.13.2/files/app/index.html"
+   "repo": "releases/v0.13.3/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "969d69bd4dc0b911cae62b04b48ccf1d79b6f07d1ca0d82609ddad4af568137d",
-   "size": 23293,
+   "sha256": "9fddc2b456d651b0499aef4f524a6777ed71551c60428696548fdd51e1e854c7",
+   "size": 24568,
    "enc": "text",
-   "repo": "releases/v0.13.2/files/docs/使用说明.md"
+   "repo": "releases/v0.13.3/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "eac79e038d1838c454ed45d9874263e1ae05a60431a0abf42a25468cb040e733",
-   "size": 27286,
+   "sha256": "c0e9efe6192ba2adcb78b717a4d513a92e3ea783d2933cecf4c1ca409d8cc5f8",
+   "size": 29403,
    "enc": "text",
-   "repo": "releases/v0.13.2/files/docs/版本记录.md"
+   "repo": "releases/v0.13.3/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -190,10 +190,10 @@
    "repo": "releases/v0.10.0/files/scripts/seller_login.py"
   },
   "scripts/serve.py": {
-   "sha256": "47c3883657a7f6096fd16b2114626ee242acffd0fd0435ec4196cb3c6ea44294",
-   "size": 82561,
+   "sha256": "73f2ac438b0f78beb4852c8e99596f534af3fa0a39af2db866e4353d89da17e9",
+   "size": 83733,
    "enc": "text",
-   "repo": "releases/v0.13.2/files/scripts/serve.py"
+   "repo": "releases/v0.13.3/files/scripts/serve.py"
   },
   "scripts/texts.py": {
    "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
@@ -214,10 +214,10 @@
    "repo": "releases/v0.10.0/files/scripts/updater.py"
   },
   "scripts/video_edit.py": {
-   "sha256": "e2c9e9f87d0333768422d1bbd7034db97c53ce4755d83bf70b5798ae50994255",
-   "size": 28084,
+   "sha256": "44234242f56f18b961dca850d4ed22bfa8848ff30162d109f2ece94592919fd2",
+   "size": 35630,
    "enc": "text",
-   "repo": "releases/v0.13.0/files/scripts/video_edit.py"
+   "repo": "releases/v0.13.3/files/scripts/video_edit.py"
   },
   "scripts/video_space.py": {
    "sha256": "df7e5cefd0eecddd540990faf8e30691087e868a46d7202df5ae7bf4aa7ad169",
@@ -232,10 +232,10 @@
    "repo": "releases/v0.13.2/files/scripts/watermark.py"
   },
   "scripts/workbench_template.html": {
-   "sha256": "322d5a89e9f0bc6b434b5202b6cca51d5593fce3a1f5d3cda277ea08ec69a1f3",
-   "size": 134727,
+   "sha256": "44171912f5bec0dc9faf27d975280d4a3f33e74f085415fdad1620e165b3d885",
+   "size": 140961,
    "enc": "text",
-   "repo": "releases/v0.13.2/files/scripts/workbench_template.html"
+   "repo": "releases/v0.13.3/files/scripts/workbench_template.html"
   },
   "shared/common.json": {
    "sha256": "180c3b46cb968c6ba5a8f3db0708f04b3dc0ceb521d7d360467d953e45471d7f",
