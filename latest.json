@@ -1,7 +1,7 @@
 {
- "version": "0.15.0",
+ "version": "0.15.1",
  "released": "2026-12-31",
- "notes": "v0.15.0：①上架自动挂已过审主图视频与试看热点，未过审先入库/存草稿，接着上架下一个并循环回头补挂，新增「补挂待审视频」按钮；②主图水印统一左上角并避开装饰；③暖色/教程/工具三套主图布局重做，核心词居中最醒目，消除中部大留白；④主图视频成品改为唯一文件名 主图视频_核心词_ID.mp4 并自动迁移旧文件，打包同步同名；⑤概览源商品信息新增商品链接（打开/复制按钮）与商品类目（名称+ID）。",
+ "notes": "v0.15.1：顶栏重做——改名「淘宝虚拟工作台」并加大字号，新增金色购物袋 LOGO 与新网站图标；采集/编辑/发布/清理改为分段胶囊导航，间距与字号加大、选中整片金色高亮更醒目；编辑页商品总数从步骤标签旁移到下方搜索栏最右侧，显示「共 X 个商品」（筛选时附显示筛选出 N 个）；「发布」角标改为独立红色圆角胶囊避免与步骤号混淆。",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -16,22 +16,22 @@
    "repo": "releases/v0.10.0/files/README.md"
   },
   "app/app.css": {
-   "sha256": "2d6eb126b513bff2933cd0bd0b7b727f2ef30932c02128e7f75fb1c6d1d90792",
-   "size": 25898,
+   "sha256": "72d184419a91ec0c89ae03241043bb7d643d2b8e418f5274fa4232c479670103",
+   "size": 27630,
    "enc": "text",
-   "repo": "releases/v0.10.1/files/app/app.css"
+   "repo": "releases/v0.15.1/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "5529fca37d0a175e456bc56cade2ede5eee0cab81e8e95b49ddacf4ef95591a5",
-   "size": 117213,
+   "sha256": "1f748514b8293fd73385aabd5f61a041524b1c8204543099dc485bfe7a36d93b",
+   "size": 117544,
    "enc": "text",
-   "repo": "releases/v0.15.0/files/app/app.js"
+   "repo": "releases/v0.15.1/files/app/app.js"
   },
   "app/index.html": {
-   "sha256": "5db122e9334290f768a5017dc3e89f3d69a5e7bfc7540d8b89ff10ce074b8346",
-   "size": 20060,
+   "sha256": "c57d24c2d8adc76a166a98e6855b2e88ac4b7fa51e93a57ceb97e7f2334332fb",
+   "size": 21291,
    "enc": "text",
-   "repo": "releases/v0.15.0/files/app/index.html"
+   "repo": "releases/v0.15.1/files/app/index.html"
   },
   "docs/使用说明.md": {
    "sha256": "af3f18c0519090aa025b9574cb2a5a14c935084873f8db4e8523e6210c7c2775",
