@@ -1,7 +1,7 @@
 {
- "version": "0.13.1",
+ "version": "0.13.2",
  "released": "2026-12-30",
- "notes": "修复图片水印保存报 Failed to fetch（删除保护钩子掐断后台请求）；详情水印默认透明度降至0.10、描边调细、滑块范围收窄更好调；平铺默认密度降低约一半以上；平铺/九宫格/单个水印全部保证完整出现在图内不被边框裁切。",
+ "notes": "全局图片水印改为只作用于今后新出图商品：保存设置不再对已出图宝贝重烧水印，已出图宝贝锁定初始水印快照（重跑生成也不变），单个宝贝仍可在编辑页独立覆盖；编辑页「图片水印」面板改为可展开收起、默认收起并显示摘要。",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -22,28 +22,28 @@
    "repo": "releases/v0.10.1/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "67fb65354ab20e51d9958414b4d8d9331b590ba14b9e81693a5fb8a2eb035bda",
-   "size": 109316,
+   "sha256": "04fc576b6c4add3e7e0809ff2d21c94dda9e8f836a7e846dccd77aabaf552712",
+   "size": 109193,
    "enc": "text",
-   "repo": "releases/v0.13.1/files/app/app.js"
+   "repo": "releases/v0.13.2/files/app/app.js"
   },
   "app/index.html": {
-   "sha256": "dad31e3f8a900913f7b306764a6030b9679a04b768cdc7441de16285c7b947e8",
-   "size": 19851,
+   "sha256": "ea99d374633d3ce12927f98a25a407cc79d659da738d85d528b8591e118a9be9",
+   "size": 19850,
    "enc": "text",
-   "repo": "releases/v0.13.1/files/app/index.html"
+   "repo": "releases/v0.13.2/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "935a9cde982cf7e91ff3e19ec1020ae63927b60a475ebb38aa05a88338943a03",
-   "size": 22804,
+   "sha256": "969d69bd4dc0b911cae62b04b48ccf1d79b6f07d1ca0d82609ddad4af568137d",
+   "size": 23293,
    "enc": "text",
-   "repo": "releases/v0.13.1/files/docs/使用说明.md"
+   "repo": "releases/v0.13.2/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "d9e6b2affcc632051b69fce20673c63c47b8c6c3d2ad1182f17673f3a6dfa706",
-   "size": 25675,
+   "sha256": "eac79e038d1838c454ed45d9874263e1ae05a60431a0abf42a25468cb040e733",
+   "size": 27286,
    "enc": "text",
-   "repo": "releases/v0.13.1/files/docs/版本记录.md"
+   "repo": "releases/v0.13.2/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -70,10 +70,10 @@
    "repo": "releases/v0.10.0/files/scripts/build.py"
   },
   "scripts/build_workbench.py": {
-   "sha256": "67d70ccbeb8c33153ae36f8413f8ac1dfb3a277f9aa02acd62c8ccc8c3f6bb8c",
-   "size": 24466,
+   "sha256": "2c56b5f730521476ef1b498199310ad9ca57c320715b988db81bcc4fed98ca63",
+   "size": 24478,
    "enc": "text",
-   "repo": "releases/v0.13.0/files/scripts/build_workbench.py"
+   "repo": "releases/v0.13.2/files/scripts/build_workbench.py"
   },
   "scripts/collect.py": {
    "sha256": "0661d9525a18cba7d97c11fef7356622e5e0421742fbec0343df3b44ae59d7c2",
@@ -190,10 +190,10 @@
    "repo": "releases/v0.10.0/files/scripts/seller_login.py"
   },
   "scripts/serve.py": {
-   "sha256": "304968c5e18b5fa9b521f1cf3e218f69819bad614dbcf98986e7c5a542620798",
-   "size": 82496,
+   "sha256": "47c3883657a7f6096fd16b2114626ee242acffd0fd0435ec4196cb3c6ea44294",
+   "size": 82561,
    "enc": "text",
-   "repo": "releases/v0.13.1/files/scripts/serve.py"
+   "repo": "releases/v0.13.2/files/scripts/serve.py"
   },
   "scripts/texts.py": {
    "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
@@ -226,16 +226,16 @@
    "repo": "releases/v0.10.0/files/scripts/video_space.py"
   },
   "scripts/watermark.py": {
-   "sha256": "d5ab927ca67d213eb722b57011d68ccdd21d3f24663d90a7e07cc821fdcf1733",
-   "size": 12909,
+   "sha256": "d1d363baa2a487e94c12a5093fc8389686e7aef0e6da5206519b570e54e8d982",
+   "size": 14785,
    "enc": "text",
-   "repo": "releases/v0.13.1/files/scripts/watermark.py"
+   "repo": "releases/v0.13.2/files/scripts/watermark.py"
   },
   "scripts/workbench_template.html": {
-   "sha256": "08b2346d18933e1fe0b3eb0ad0c6908c07c2bc1c846d1172fe930773d182f21b",
-   "size": 132932,
+   "sha256": "322d5a89e9f0bc6b434b5202b6cca51d5593fce3a1f5d3cda277ea08ec69a1f3",
+   "size": 134727,
    "enc": "text",
-   "repo": "releases/v0.13.1/files/scripts/workbench_template.html"
+   "repo": "releases/v0.13.2/files/scripts/workbench_template.html"
   },
   "shared/common.json": {
    "sha256": "180c3b46cb968c6ba5a8f3db0708f04b3dc0ceb521d7d360467d953e45471d7f",
