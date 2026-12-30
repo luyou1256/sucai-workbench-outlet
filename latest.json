@@ -1,7 +1,7 @@
 {
- "version": "0.11.0",
+ "version": "0.12.0",
  "released": "2026-12-30",
- "notes": "核心关键词提取优化：结合标题+主图识别文字选词，主图01四套模板改为核心词大字+年份弱化；工作台可改核心词、一键重算关键词（含存量商品）",
+ "notes": "图片水印：设置里全局配置（文字/图片水印），主图按4套模板预设位置自动烧录，详情支持单个/平铺/九宫格；编辑页预览区可拖动/旋转/缩放/透明度并保存为单商品专属水印",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -22,28 +22,28 @@
    "repo": "releases/v0.10.1/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "cf8efcffc6dce74065be28d443659274f8dba1ed369f1177225c26c682c2927c",
-   "size": 107113,
+   "sha256": "6c522cda90584921a22673e25f0c0a308443c1cc4101db789abe9507dfdd3757",
+   "size": 109317,
    "enc": "text",
-   "repo": "releases/v0.11.0/files/app/app.js"
+   "repo": "releases/v0.12.0/files/app/app.js"
   },
   "app/index.html": {
-   "sha256": "c6f839e8a14a61447c1b827441b1e1474b82889b989ee85a4cfd1a007367718e",
-   "size": 16858,
+   "sha256": "441f071967a85271b814013a81ed6203f1d3d1e1e5b0db72fbbd33133ab286c5",
+   "size": 19849,
    "enc": "text",
-   "repo": "releases/v0.11.0/files/app/index.html"
+   "repo": "releases/v0.12.0/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "22a69e69146f9e7700912c442e7f84271c8f989d7c10cf2b24585a1a2dc96730",
-   "size": 19402,
+   "sha256": "5365cbfa0036cbaaec33c4ab70e732c80bdc22f762b0eee552fc499b7e1e0b57",
+   "size": 20740,
    "enc": "text",
-   "repo": "releases/v0.11.0/files/docs/使用说明.md"
+   "repo": "releases/v0.12.0/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "68c306dc90dd1d52c2309c27f61d8b533867bf998b091af284e676acff1bbec6",
-   "size": 19306,
+   "sha256": "1d857001a3330789b98e657eb69f43b21869902ccf380ab2fdf6852da2d79279",
+   "size": 21274,
    "enc": "text",
-   "repo": "releases/v0.11.0/files/docs/版本记录.md"
+   "repo": "releases/v0.12.0/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -70,10 +70,10 @@
    "repo": "releases/v0.10.0/files/scripts/build.py"
   },
   "scripts/build_workbench.py": {
-   "sha256": "dfcf0a4949fa44ce2cad4d3b7ff537dc8f1aeb4440273f072577cf09ec815e3a",
-   "size": 23013,
+   "sha256": "8872aa83f0c617ee81a078c95ffaddfab6af0de6d73a1da258fc6da8f95f3c5d",
+   "size": 23846,
    "enc": "text",
-   "repo": "releases/v0.11.0/files/scripts/build_workbench.py"
+   "repo": "releases/v0.12.0/files/scripts/build_workbench.py"
   },
   "scripts/collect.py": {
    "sha256": "0661d9525a18cba7d97c11fef7356622e5e0421742fbec0343df3b44ae59d7c2",
@@ -82,10 +82,10 @@
    "repo": "releases/v0.10.0/files/scripts/collect.py"
   },
   "scripts/config.py": {
-   "sha256": "8d50795040f07eb3f9fbe49da5b643d275a57d1fdbec2a28595f8d1076f20db1",
-   "size": 13862,
+   "sha256": "3954a6e5ee67c57115d84658c656da7414a5c6bb4feac4705d2dce94385403c3",
+   "size": 14155,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/scripts/config.py"
+   "repo": "releases/v0.12.0/files/scripts/config.py"
   },
   "scripts/extract.py": {
    "sha256": "c7ce47d0617f17e572f7cf40502131a2b4a0cd9c1a41d489167c41db79c4ea65",
@@ -130,10 +130,10 @@
    "repo": "releases/v0.10.0/files/scripts/jobs.py"
   },
   "scripts/layout.py": {
-   "sha256": "85bddb82849373e1f47269420916e92c1a6d5c739ca6dffd1f5de2d390ea8c54",
-   "size": 14480,
+   "sha256": "9da23f6acc71ed7f9a65b4827f9d700f9fe4b510466abf98253a576b72edcf95",
+   "size": 15512,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/scripts/layout.py"
+   "repo": "releases/v0.12.0/files/scripts/layout.py"
   },
   "scripts/login.py": {
    "sha256": "6021990c68244898138661e6f70df0e6a525de6ebec975f8969811df7053ea05",
@@ -190,10 +190,10 @@
    "repo": "releases/v0.10.0/files/scripts/seller_login.py"
   },
   "scripts/serve.py": {
-   "sha256": "cbac24dc73da5fad136ca9a70a5d2101b441d706f809f67d4f8ef885bb091927",
-   "size": 69358,
+   "sha256": "c0e3a8ae174e7a3280f366251bf21adc7e80ab170eca86bc280b4a88c95c4899",
+   "size": 73409,
    "enc": "text",
-   "repo": "releases/v0.11.0/files/scripts/serve.py"
+   "repo": "releases/v0.12.0/files/scripts/serve.py"
   },
   "scripts/texts.py": {
    "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
@@ -219,11 +219,17 @@
    "enc": "text",
    "repo": "releases/v0.10.0/files/scripts/video_space.py"
   },
-  "scripts/workbench_template.html": {
-   "sha256": "1b662c7ae6d3fbd238b13bd6deaad8fb0a7bcf9768f77314290b079725e4e1c9",
-   "size": 88668,
+  "scripts/watermark.py": {
+   "sha256": "9546c6e3786dd1490794444f66256e5a64c2535bc28cd6a8f85796f6f4ddd0ed",
+   "size": 11967,
    "enc": "text",
-   "repo": "releases/v0.11.0/files/scripts/workbench_template.html"
+   "repo": "releases/v0.12.0/files/scripts/watermark.py"
+  },
+  "scripts/workbench_template.html": {
+   "sha256": "7c39b61d9ad8e7f11cd1fc83c1b4f99c9e1d7a4192bb1db82f0d876191eaa697",
+   "size": 102629,
+   "enc": "text",
+   "repo": "releases/v0.12.0/files/scripts/workbench_template.html"
   },
   "shared/common.json": {
    "sha256": "180c3b46cb968c6ba5a8f3db0708f04b3dc0ceb521d7d360467d953e45471d7f",
