@@ -1,7 +1,7 @@
 {
- "version": "0.13.0",
+ "version": "0.13.1",
  "released": "2026-12-30",
- "notes": "新增视频轻量编辑：原图资源-视频每个视频下方新增「✎ 编辑视频」。主图模板模式（4套1:1模板：红金/暖橙/清新绿/深蓝，AI预填文字可改，输出1080×1080 MP4保留声音）+ 普通模式（拖拽框选打码去水印/马赛克、文字水印、片段裁剪、5秒预览）。另含 v0.11 关键词优化与 v0.12 图片水印。",
+ "notes": "修复图片水印保存报 Failed to fetch（删除保护钩子掐断后台请求）；详情水印默认透明度降至0.10、描边调细、滑块范围收窄更好调；平铺默认密度降低约一半以上；平铺/九宫格/单个水印全部保证完整出现在图内不被边框裁切。",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -22,28 +22,28 @@
    "repo": "releases/v0.10.1/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "6c522cda90584921a22673e25f0c0a308443c1cc4101db789abe9507dfdd3757",
-   "size": 109317,
+   "sha256": "67fb65354ab20e51d9958414b4d8d9331b590ba14b9e81693a5fb8a2eb035bda",
+   "size": 109316,
    "enc": "text",
-   "repo": "releases/v0.12.0/files/app/app.js"
+   "repo": "releases/v0.13.1/files/app/app.js"
   },
   "app/index.html": {
-   "sha256": "2b1f2dff12906f07e1536c2d75e595bdcb5e61a55fba92cb463b9ecd175d7e57",
-   "size": 19849,
+   "sha256": "dad31e3f8a900913f7b306764a6030b9679a04b768cdc7441de16285c7b947e8",
+   "size": 19851,
    "enc": "text",
-   "repo": "releases/v0.13.0/files/app/index.html"
+   "repo": "releases/v0.13.1/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "378aab17de66debe741fc1cbdacaef9a2f6c4bb73a226fd39b01267187676097",
+   "sha256": "935a9cde982cf7e91ff3e19ec1020ae63927b60a475ebb38aa05a88338943a03",
    "size": 22804,
    "enc": "text",
-   "repo": "releases/v0.13.0/files/docs/使用说明.md"
+   "repo": "releases/v0.13.1/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "52e7a42507937a699a16cb9422e2e015d1503fad389ba0281c7f00b88d85fe68",
-   "size": 24356,
+   "sha256": "d9e6b2affcc632051b69fce20673c63c47b8c6c3d2ad1182f17673f3a6dfa706",
+   "size": 25675,
    "enc": "text",
-   "repo": "releases/v0.13.0/files/docs/版本记录.md"
+   "repo": "releases/v0.13.1/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -130,10 +130,10 @@
    "repo": "releases/v0.10.0/files/scripts/jobs.py"
   },
   "scripts/layout.py": {
-   "sha256": "9da23f6acc71ed7f9a65b4827f9d700f9fe4b510466abf98253a576b72edcf95",
-   "size": 15512,
+   "sha256": "46452ab70329ec3747e10c5ce24f1a9b86f442ccc2e661616437a689e9515888",
+   "size": 15934,
    "enc": "text",
-   "repo": "releases/v0.12.0/files/scripts/layout.py"
+   "repo": "releases/v0.13.1/files/scripts/layout.py"
   },
   "scripts/login.py": {
    "sha256": "6021990c68244898138661e6f70df0e6a525de6ebec975f8969811df7053ea05",
@@ -190,10 +190,10 @@
    "repo": "releases/v0.10.0/files/scripts/seller_login.py"
   },
   "scripts/serve.py": {
-   "sha256": "4563b05f6dde2d8546d998eed6c851ce07842454a629c9ef9537d64271d4db7c",
-   "size": 79454,
+   "sha256": "304968c5e18b5fa9b521f1cf3e218f69819bad614dbcf98986e7c5a542620798",
+   "size": 82496,
    "enc": "text",
-   "repo": "releases/v0.13.0/files/scripts/serve.py"
+   "repo": "releases/v0.13.1/files/scripts/serve.py"
   },
   "scripts/texts.py": {
    "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
@@ -226,16 +226,16 @@
    "repo": "releases/v0.10.0/files/scripts/video_space.py"
   },
   "scripts/watermark.py": {
-   "sha256": "9546c6e3786dd1490794444f66256e5a64c2535bc28cd6a8f85796f6f4ddd0ed",
-   "size": 11967,
+   "sha256": "d5ab927ca67d213eb722b57011d68ccdd21d3f24663d90a7e07cc821fdcf1733",
+   "size": 12909,
    "enc": "text",
-   "repo": "releases/v0.12.0/files/scripts/watermark.py"
+   "repo": "releases/v0.13.1/files/scripts/watermark.py"
   },
   "scripts/workbench_template.html": {
-   "sha256": "403fc6416117fb631a55afeec7040813ffe7792101871b7267dbf84b27016d27",
-   "size": 132170,
+   "sha256": "08b2346d18933e1fe0b3eb0ad0c6908c07c2bc1c846d1172fe930773d182f21b",
+   "size": 132932,
    "enc": "text",
-   "repo": "releases/v0.13.0/files/scripts/workbench_template.html"
+   "repo": "releases/v0.13.1/files/scripts/workbench_template.html"
   },
   "shared/common.json": {
    "sha256": "180c3b46cb968c6ba5a8f3db0708f04b3dc0ceb521d7d360467d953e45471d7f",
