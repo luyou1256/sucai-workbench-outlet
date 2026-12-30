@@ -1,0 +1,241 @@
+{
+ "version": "0.10.0",
+ "released": "2026-12-30",
+ "notes": "首个可自动更新版本：顶栏「检查更新」/发现新版提示；发布页列表紧凑化 + 全选按钮",
+ "files": {
+  ".env.example": {
+   "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
+   "size": 305,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/.env.example"
+  },
+  "README.md": {
+   "sha256": "a623b13e643f1dfdd96c80ad45babe0a912105b08fd5e8c3c984533a43a0319e",
+   "size": 54022,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/README.md"
+  },
+  "app/app.css": {
+   "sha256": "09ee9257a89545f9546b99334b26093b76f9a0c3c8738a7c8dec932f0228d182",
+   "size": 24445,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/app/app.css"
+  },
+  "app/app.js": {
+   "sha256": "87f8ec1a84d05f0148945697df89e2e5e2be7a09e01d9f048ac82d86aadbdc65",
+   "size": 104786,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/app/app.js"
+  },
+  "app/index.html": {
+   "sha256": "51461b5862c6f23eb0173176592f17f854abb5c5ed170b8e10c937fbc177ced3",
+   "size": 17085,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/app/index.html"
+  },
+  "docs/使用说明.md": {
+   "sha256": "c0e8f7307fb489bef7f973cd43d73f4d771e670e283f66e185ad17b461007081",
+   "size": 18426,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/docs/使用说明.md"
+  },
+  "docs/版本记录.md": {
+   "sha256": "b0467cd1f5668eb29ee53989b1be96b40677eb8b0acbb6b1b5f0abc014cab961",
+   "size": 16672,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/docs/版本记录.md"
+  },
+  "docs/阶段B方案.md": {
+   "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
+   "size": 6555,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/docs/阶段B方案.md"
+  },
+  "scripts/ai.py": {
+   "sha256": "de2fa9493e1b18905278eef0609e3ce49f7bfa173413dac266dffc5b06075f1d",
+   "size": 4832,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/ai.py"
+  },
+  "scripts/analyze.py": {
+   "sha256": "2b78235c1ca9f83008e85d335f19a1ee9762b43ea26684aed6349b48d8e64b0a",
+   "size": 6384,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/analyze.py"
+  },
+  "scripts/build.py": {
+   "sha256": "1c2efee15471ee0fb105f4f8fa98518c21f6eb53430b8415f93b2ee6fabfa8b9",
+   "size": 14073,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/build.py"
+  },
+  "scripts/build_workbench.py": {
+   "sha256": "c2751eec34ed91d58dfc821baa94788000be4abc6be85e15c7ef5936d704ba89",
+   "size": 23338,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/build_workbench.py"
+  },
+  "scripts/collect.py": {
+   "sha256": "0661d9525a18cba7d97c11fef7356622e5e0421742fbec0343df3b44ae59d7c2",
+   "size": 7109,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/collect.py"
+  },
+  "scripts/config.py": {
+   "sha256": "8d50795040f07eb3f9fbe49da5b643d275a57d1fdbec2a28595f8d1076f20db1",
+   "size": 13862,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/config.py"
+  },
+  "scripts/extract.py": {
+   "sha256": "c7ce47d0617f17e572f7cf40502131a2b4a0cd9c1a41d489167c41db79c4ea65",
+   "size": 7249,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/extract.py"
+  },
+  "scripts/extract_videos.py": {
+   "sha256": "d054984aa592163b26b1eb4d4abefe7617d4d633ce20d42e4d25e382a1372e87",
+   "size": 3393,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/extract_videos.py"
+  },
+  "scripts/gen_content.py": {
+   "sha256": "03dd09a526deead58b8d3d4091960e30b9c4e3781ebc94d4b717a07902d2dcf6",
+   "size": 19302,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/gen_content.py"
+  },
+  "scripts/gen_tpl.py": {
+   "sha256": "8577cb6fc89a456b0610fed7696035243ef2d23876856bdf2537100f995eac21",
+   "size": 24136,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/gen_tpl.py"
+  },
+  "scripts/health.py": {
+   "sha256": "d8437438d3baed74c8b1575d36edd1b31885cf4b42dc7601f08252b1038d860a",
+   "size": 6193,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/health.py"
+  },
+  "scripts/imgedit.py": {
+   "sha256": "8b5849a230eb6a143504b985254e19c87f6e747e7a54a3d21b1401e0b370b283",
+   "size": 5843,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/imgedit.py"
+  },
+  "scripts/jobs.py": {
+   "sha256": "6fc8bff4d322422aa99874c22a4b2fc909bf7099f53a3dd824f9fe9701765907",
+   "size": 25501,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/jobs.py"
+  },
+  "scripts/layout.py": {
+   "sha256": "85bddb82849373e1f47269420916e92c1a6d5c739ca6dffd1f5de2d390ea8c54",
+   "size": 14480,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/layout.py"
+  },
+  "scripts/login.py": {
+   "sha256": "6021990c68244898138661e6f70df0e6a525de6ebec975f8969811df7053ea05",
+   "size": 4212,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/login.py"
+  },
+  "scripts/main_extra.py": {
+   "sha256": "50e5385237a9704979b81137e891dcdb533125e97a812b91f117fd18823604d4",
+   "size": 18028,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/main_extra.py"
+  },
+  "scripts/migrate_products.py": {
+   "sha256": "f62efaf8bf95a724b1621258bd57d2a535b819d7a112b3f20b6db19af11583bc",
+   "size": 1396,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/migrate_products.py"
+  },
+  "scripts/paths.py": {
+   "sha256": "2959ab168c62f66abb56f05533bb773784391137b14659adbd7b9b506897d877",
+   "size": 5009,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/paths.py"
+  },
+  "scripts/preview_cfg.py": {
+   "sha256": "f0946ec136d09e9f7b6257494a245966a6065ee70e347dd9103260504a724270",
+   "size": 4479,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/preview_cfg.py"
+  },
+  "scripts/projdir.py": {
+   "sha256": "75e53869b818e46b0dd5c4891f696e24bd219cb80956900fc92cfe798e52aa9d",
+   "size": 10520,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/projdir.py"
+  },
+  "scripts/qn_publish.py": {
+   "sha256": "c69079bd8707c80217839204314fafb66bf4adeb84ee72d7473d65bf066504b5",
+   "size": 55941,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/qn_publish.py"
+  },
+  "scripts/render.py": {
+   "sha256": "bf73fbd42ee011532a3e1aa1b64bf381559ab6b1009009778d0502f3f2b597e6",
+   "size": 69154,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/render.py"
+  },
+  "scripts/seller_login.py": {
+   "sha256": "2f92812265bbf30b0fe77ecc67c64ea106449c72552f742b7a19065975598f3c",
+   "size": 3134,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/seller_login.py"
+  },
+  "scripts/serve.py": {
+   "sha256": "60b7cd1d258ecd4b2ce198b0613a92af5f53da19594344e5ed1ce0107b6fbdb9",
+   "size": 67072,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/serve.py"
+  },
+  "scripts/texts.py": {
+   "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
+   "size": 1630,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/texts.py"
+  },
+  "scripts/tpl.py": {
+   "sha256": "da448f4253b14e8d5c51467f399f3b9bda2ee5a401406cc786d874a78ce99486",
+   "size": 3404,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/tpl.py"
+  },
+  "scripts/updater.py": {
+   "sha256": "eea4ee3b835ae7c3e8c47b6a1096330487d2e5458c7d6fca35a5c940de8bdcfa",
+   "size": 15382,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/updater.py"
+  },
+  "scripts/video_space.py": {
+   "sha256": "df7e5cefd0eecddd540990faf8e30691087e868a46d7202df5ae7bf4aa7ad169",
+   "size": 17907,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/video_space.py"
+  },
+  "scripts/workbench_template.html": {
+   "sha256": "9e177b3b10e891554b5d6f472b753a141457467683019a40321cc65331b2c608",
+   "size": 86802,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/workbench_template.html"
+  },
+  "shared/common.json": {
+   "sha256": "180c3b46cb968c6ba5a8f3db0708f04b3dc0ceb521d7d360467d953e45471d7f",
+   "size": 759,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/shared/common.json"
+  },
+  "启动工作台.bat": {
+   "sha256": "646dd411a81108fc3416a8f59e755dd9a186bf0b9ffc65b545dd1491d2551bcf",
+   "size": 822,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/启动工作台.bat"
+  }
+ }
+}
