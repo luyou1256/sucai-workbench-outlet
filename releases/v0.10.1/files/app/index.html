@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虚拟商品素材工作台</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2212%22 fill=%22%23f2c14e%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/app/app.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="hdr-in">
+    <div class="brand"><i></i>虚拟商品素材工作台 <span class="ver" id="verBadge">v0.10.1</span></div>
+    <nav class="modnav" id="modNav">
+      <button data-mod="collect"><b>1</b>采集</button>
+      <button data-mod="edit"><b>2</b>编辑 <em class="badge hidden" id="editBadge"></em></button>
+      <button data-mod="publish"><b>3</b>发布 <em class="badge hidden" id="pubBadge"></em></button>
+      <button data-mod="cleanup"><b>4</b>清理</button>
+    </nav>
+    <div class="hdr-right" id="hdrRight">
+      <span class="updwrap">
+        <button class="updbtn" id="updateBtn" title="从 GitHub 检查有没有新版本">⟳ 检查更新</button>
+        <button class="updpill hidden" id="updatePill" disabled></button>
+      </span>
+    </div>
+  </div>
+</header>
+<div id="updBanner" class="updbar hidden" role="status"></div>
+<main class="main">
+
+<!-- ================= 采集 ================= -->
+<section id="mod-collect" class="mod">
+  <div class="panel topinfo">
+    <div class="infobar">
+      <div class="infoitem">
+        <span class="ilbl">淘宝登录</span>
+        <span id="loginState" class="pill">未检测</span>
+        <span class="ihint" id="loginHint"></span>
+      </div>
+      <span class="ivsep"></span>
+      <div class="infoitem">
+        <span class="ilbl">默认模板</span>
+        <b id="defStyleName">—</b>
+        <span class="ihint" id="defStyleHint"></span>
+      </div>
+      <span class="ivsep"></span>
+      <div class="infoitem">
+        <span class="ilbl">千牛登录</span>
+        <span id="colQnState" class="pill">未检测</span>
+        <span class="ihint" id="colQnHint"></span>
+        <button class="linkbtn" id="btnColQnLogin">登录千牛</button>
+      </div>
+      <span class="ivsep"></span>
+      <div class="infoitem">
+        <span class="ilbl">部署环境自检</span>
+        <span id="healthState" class="pill">检测中…</span>
+        <span class="ihint" id="healthHint"></span>
+        <button class="linkbtn" id="btnHealthDetail">详情</button>
+      </div>
+      <span class="grow"></span>
+      <button class="ghost" id="btnOpenSet">⚙ 设置</button>
+    </div>
+    <div id="healthBox" class="healthbox hidden"></div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-h"><h2>商品链接</h2><span class="hint">一行一个链接；可直接粘贴整段分享文案（自动提取商品 id）；已采集过的自动跳过，不覆盖已编辑内容</span></div>
+    <textarea id="colInput" class="links" rows="7" spellcheck="false" placeholder="https://item.taobao.com/item.htm?id=1001566805101&#10;https://item.taobao.com/item.htm?id=1039807967241&#10;..."></textarea>
+    <div class="colbar">
+      <button class="ghost sm" id="btnImport">导入 TXT</button>
+      <input type="file" id="txtFile" accept=".txt,text/plain" hidden>
+      <button class="ghost sm" id="btnClearInput">清空</button>
+      <span id="colParsed" class="hint"></span>
+      <span class="grow"></span>
+      <button class="ghost" id="btnPause" disabled>暂停</button>
+      <button class="ghost danger" id="btnStop" disabled>停止</button>
+      <button class="primary" id="btnCollect">开始采集</button>
+      <button class="primary gold" id="btnProduce" hidden>开始制作</button>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-h"><h2>进度</h2><span class="hint" id="jobHint"></span></div>
+    <div id="jobBox" class="jobbox"><div class="empty">暂无任务。粘贴链接后点「开始采集」。</div></div>
+  </div>
+</section>
+
+<!-- ================= 编辑 ================= -->
+<section id="mod-edit" class="mod hidden">
+  <div class="topbar">
+    <input id="editSearch" class="search" placeholder="搜索商品 ID / 标题…" spellcheck="false">
+    <div class="chips" id="editFilter">
+      <button data-f="all" class="on">全部</button>
+      <button data-f="produced">已完成</button>
+      <button data-f="pending">待制作</button>
+      <button data-f="published">已发布</button>
+      <button data-f="cleaned">已清理</button>
+    </div>
+    <span class="grow"></span>
+  </div>
+  <div id="editNotice" class="notice hidden"></div>
+  <div id="editList" class="plist"></div>
+</section>
+
+<!-- ================= 发布 ================= -->
+<section id="mod-publish" class="mod hidden">
+  <div class="panel topinfo">
+    <div class="infobar">
+      <div class="infoitem">
+        <span class="ilbl">千牛登录</span>
+        <span id="pubQnState" class="pill">未检测</span>
+        <span class="ihint" id="pubQnHint"></span>
+        <button class="linkbtn" id="btnPubQnLogin">登录千牛</button>
+      </div>
+      <span class="ivsep"></span>
+      <div class="infoitem">
+        <span class="ilbl">发布状态检测</span>
+        <span id="pubChkState" class="pill">未检测</span>
+        <span class="ihint" id="pubChkHint"></span>
+        <button class="linkbtn" id="btnPubRecheck">重新检测</button>
+      </div>
+      <span class="grow"></span>
+      <button class="ghost" id="btnPubOpenSet">⚙ 设置</button>
+    </div>
+  </div>
+  <div id="pubNotice" class="notice hidden"></div>
+  <div class="panel">
+    <div class="panel-h pubhead">
+      <h2>发布队列</h2>
+      <span class="hint" id="pubQueueHint">按顺序上架；上架位置在「设置 → 发布」里选择（草稿箱 / 仓库中）</span>
+      <span class="grow"></span>
+      <button class="ghost sm" id="btnPubSelAll" title="勾选/取消勾选所有可上架的商品">全选</button>
+      <button class="ghost sm" id="btnPubBatchAll">全部上架</button>
+      <button class="primary sm" id="btnPubBatchSel" disabled>上架已勾选（0）</button>
+    </div>
+    <div id="pubList" class="plist"></div>
+  </div>
+</section>
+
+<!-- ================= 清理 ================= -->
+<section id="mod-cleanup" class="mod hidden">
+  <div class="panel">
+    <div class="panel-h"><h2>清理</h2><span class="hint">按采集日期分组；已上架商品可直接清理，未上架需二次确认；清理先移入回收站，清空后不可恢复</span></div>
+    <div id="cleanBox"></div>
+  </div>
+</section>
+
+</main>
+
+<div id="toast" class="toast hidden"></div>
+<div id="modal" class="modal hidden">
+  <div class="mbox">
+    <div id="modalTitle" class="mtitle"></div>
+    <div id="modalBody" class="mbody"></div>
+    <div class="mact">
+      <button class="ghost" id="modalCancel">取消</button>
+      <button class="primary" id="modalOk">确认</button>
+    </div>
+  </div>
+</div>
+<div id="lightbox" class="lightbox hidden"><img id="lightboxImg" src="" alt=""></div>
+<div id="setDlg" class="modal hidden">
+  <div class="dlgbox dlgwide">
+    <div class="dlghead"><h2>设置</h2><span class="hint">保存在本机，所有商品共用</span><button class="ghost sm" id="btnSetDlgClose">关闭</button></div>
+    <div class="setwrap">
+      <nav class="setnav" id="setNav">
+        <button data-set-tab="collect">采集参数</button>
+        <button data-set-tab="archive">项目归档</button>
+        <button data-set-tab="style">默认模板</button>
+        <button data-set-tab="ai">AI 模型接口</button>
+        <button data-set-tab="login">淘宝登录</button>
+        <button data-set-tab="publish">发布设置</button>
+        <button data-set-tab="qn">千牛登录</button>
+      </nav>
+      <div class="setpanes">
+        <div class="setpane" data-set-pane="collect">
+          <h4>采集参数</h4>
+          <div class="setrow">
+            <label>采集间隔 <input type="number" id="setInterval" min="0" max="300" step="1"><span class="unit">秒</span></label>
+            <label>每批采集上限 <input type="number" id="setBatch" min="1" max="100" step="1"><span class="unit">个</span></label>
+          </div>
+          <div class="hint">每条链接之间的等待秒数；间隔越大越不容易触发风控。超过每批上限的链接本批跳过、不采集。</div>
+        </div>
+        <div class="setpane hidden" data-set-pane="archive">
+          <h4>项目目录 <span class="subhint">可选；设置后每次采集 / 制作自动按日期归档到该文件夹</span></h4>
+          <div class="setrow projrow">
+            <input type="text" id="setProjDir" class="projinput" placeholder="例如 D:\淘宝项目（留空 = 不归档）" spellcheck="false">
+            <button class="ghost sm" id="btnPickProjDir">选择文件夹…</button>
+            <button class="ghost sm" id="btnOpenProjDir">打开目录</button>
+            <button class="ghost sm" id="btnSyncProjDir">立即同步已有商品</button>
+          </div>
+          <div class="hint">执行时在总文件夹内按采集日期生成每天的文件夹，里面分「采集资料」和「制作产物」两个子文件夹（各按商品 ID 建子目录）：采集资料=原图/视频/抓包，制作产物=出图 PNG、ZIP、编辑页；增量复制，清理页清理本地文件不会删除这里的归档。</div>
+        </div>
+        <div class="setpane hidden" data-set-pane="style">
+          <h4>默认模板风格 <span class="subhint">采集制作时按它出图；制作后也可在编辑页逐个商品改</span></h4>
+          <div class="styleopts" id="setDefaultStyle"></div>
+          <div class="hint" id="styleHint"></div>
+        </div>
+        <div class="setpane hidden" data-set-pane="ai">
+          <h4>AI 模型接口 <span class="subhint">制作阶段调用：千问 VL 识图 + DeepSeek 写文案/标题/模板文案；保存在本机 .env</span></h4>
+          <div class="aigrid">
+            <div class="airo">
+              <b>千问 VL（识图）</b>
+              <label>API Key<input type="password" id="aiQwenKey" placeholder="留空 = 不修改" autocomplete="new-password"></label>
+              <label>模型<input type="text" id="aiQwenModel" placeholder="qwen3-vl-plus" spellcheck="false"></label>
+            </div>
+            <div class="airo">
+              <b>DeepSeek（文案 / 标题 / 模板文案）</b>
+              <label>API Key<input type="password" id="aiDsKey" placeholder="留空 = 不修改" autocomplete="new-password"></label>
+              <label>模型<input type="text" id="aiDsModel" placeholder="deepseek-flash" spellcheck="false"></label>
+            </div>
+          </div>
+          <div class="hint">接口地址已内置，无需填写。Key 仅保存在本机项目根的 .env 文件；「制作」时才调用，改完点下方「保存设置」生效。</div>
+        </div>
+        <div class="setpane hidden" data-set-pane="login">
+          <h4>淘宝登录 <span class="subhint">买家侧登录态（采集 / 制作用），保存在本机 .profile</span></h4>
+          <div class="loginbox">
+            <span id="dlgLoginState" class="pill">未检测</span>
+            <button class="ghost sm" id="btnLoginCheck">检测登录态</button>
+            <button class="ghost sm" id="btnLogin">扫码登录</button>
+            <span class="hint" id="dlgLoginHint">登录窗口打开后扫码，完成后回到本页点「检测登录态」</span>
+          </div>
+        </div>
+        <div class="setpane hidden" data-set-pane="qn">
+          <h4>千牛登录 <span class="subhint">卖家侧登录态（发布 / 上架 / 发布状态检测用）</span></h4>
+          <div class="loginbox">
+            <span id="dlgQnState" class="pill">未检测</span>
+            <button class="ghost sm" id="btnDlgQnLogin">登录千牛</button>
+            <span class="hint" id="dlgQnHint">点「登录千牛」会弹出 Chrome 到千牛卖家中心，手机淘宝/千牛扫码后自动保存登录态</span>
+          </div>
+        </div>
+        <div class="setpane hidden" data-set-pane="publish">
+          <h4>价格与库存</h4>
+          <div class="setrow">
+            <label>千牛一口价 <input type="number" id="setQnPrice" min="0.01" max="99999" step="0.01" style="width:92px"><span class="unit">元</span></label>
+            <label>总库存 <input type="number" id="setQnStock" min="1" max="9999999" step="1" style="width:100px"><span class="unit">件</span></label>
+            <label>已发布提醒清理 <input type="number" id="setRemind" min="1" max="365" step="1"><span class="unit">天后</span></label>
+          </div>
+          <h4>上架位置</h4>
+          <div class="setrow">
+            <label>上架到
+              <select id="setQnTarget">
+                <option value="draft">草稿箱（只存草稿，不提交；淘宝限最多 10 条）</option>
+                <option value="warehouse">仓库中（放入仓库，立即算已上架；不限数量）</option>
+              </select>
+            </label>
+          </div>
+          <div class="hint" id="qnTargetHint"></div>
+          <h4>商品类目预设</h4>
+          <div class="setrow">
+            <label>类目
+              <select id="setQnCat"></select>
+            </label>
+            <span class="hint" id="setQnCatHint"></span>
+          </div>
+          <div class="setrow hidden" id="setQnCatCustom" style="margin-top:8px">
+            <label>类目 ID <input type="text" id="setQnCatId" placeholder="如 201160807" spellcheck="false" style="width:150px"></label>
+            <label>类目名称 <input type="text" id="setQnCatName" placeholder="如 商务/设计服务>>设计服务>>设计素材/源文件" spellcheck="false" style="width:360px"></label>
+          </div>
+          <h4>品牌 / 型号预设（必填项）</h4>
+          <div class="setrow">
+            <label>品牌 <input type="text" id="setQnBrand" placeholder="other" spellcheck="false" style="width:180px"></label>
+            <label>型号 <input type="text" id="setQnModel" placeholder="通用" spellcheck="false" style="width:180px"></label>
+          </div>
+          <div class="hint">淘宝发布页「品牌」「型号」都是标星必填项：品牌默认填 <code>other</code>，会自动匹配下拉里的「other/其他」，如类目需要具体品牌可改成品牌名；型号可自由输入，默认填「通用」。</div>
+          <h4>发布间隔（批量上架时生效）</h4>
+          <div class="setrow">
+            <label>商品间隔 <input type="number" id="setPubGapMin" min="0" max="600" step="1" style="width:70px"> – <input type="number" id="setPubGapMax" min="0" max="600" step="1" style="width:70px"><span class="unit">秒（随机）</span></label>
+          </div>
+          <div class="setrow">
+            <label>每发布 <input type="number" id="setPubRestEvery" min="1" max="1000" step="1" style="width:70px"><span class="unit">个商品，休息</span> <input type="number" id="setPubRestMin" min="0" max="120" step="0.5" style="width:70px"> – <input type="number" id="setPubRestMax" min="0" max="120" step="0.5" style="width:70px"><span class="unit">分钟（随机）</span></label>
+          </div>
+          <div class="hint">批量上架时，两个商品之间随机等待「商品间隔」秒；每成功发布「每发布 N 个」后随机休息「休息」分钟再继续（最后一次不满 N 个或不剩商品时不休息）。</div>
+          <h4>试看热点</h4>
+          <div class="setrow">
+            <label class="chkline"><input type="checkbox" id="setQnHotspot"> 上架时自动写入试看热点</label>
+          </div>
+          <div class="hint">开启后，上架/存草稿时对已配置试看视频且「审核通过」的详情图，自动执行：悬停详情图 → 添加链接 → 填 mp4 链接 → 把热区框调到图片正中（左/上 22%、宽/高 56%）。视频未审核通过或热点写入失败时照常上架（该图不带热点），结果会写在上架结果提示里。</div>
+          <h4>店铺分类</h4>
+          <div class="setrow">
+            <label class="chkline"><input type="checkbox" id="setQnMonthCat"> 上架时按月份自动加入店铺分类</label>
+          </div>
+          <div class="hint">开启后每次上架/存草稿自动在发布页勾选当月分类（如「26年12月」）；如果店里还没有当月分类，会自动到千牛「宝贝分类管理」新增一个再勾选。</div>
+        </div>
+      </div>
+    </div>
+    <div class="dlgact">
+      <button class="ghost" id="btnSetDlgCancel">取消</button>
+      <button class="primary" id="btnSaveSet">保存设置</button>
+    </div>
+  </div>
+</div>
+<script src="/app/app.js"></script>
+</body>
+</html>
