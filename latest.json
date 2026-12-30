@@ -1,7 +1,7 @@
 {
- "version": "0.10.0",
+ "version": "0.10.1",
  "released": "2026-12-30",
- "notes": "首个可自动更新版本：顶栏「检查更新」/发现新版提示；发布页列表紧凑化 + 全选按钮",
+ "notes": "首页顶部新增「发现新版本 vX」横幅与「立即升级」按钮（启动自动检查 / 顶栏「⟳ 检查更新」）；确认后才下载更新，不会动本地设置/商品数据/登录状态。",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -16,34 +16,34 @@
    "repo": "releases/v0.10.0/files/README.md"
   },
   "app/app.css": {
-   "sha256": "09ee9257a89545f9546b99334b26093b76f9a0c3c8738a7c8dec932f0228d182",
-   "size": 24445,
+   "sha256": "2d6eb126b513bff2933cd0bd0b7b727f2ef30932c02128e7f75fb1c6d1d90792",
+   "size": 25898,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/app/app.css"
+   "repo": "releases/v0.10.1/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "87f8ec1a84d05f0148945697df89e2e5e2be7a09e01d9f048ac82d86aadbdc65",
-   "size": 104786,
+   "sha256": "f82664b56eebc3576930a09540ac17fd0233f0e50a5574977c4c2f8d770a3515",
+   "size": 106027,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/app/app.js"
+   "repo": "releases/v0.10.1/files/app/app.js"
   },
   "app/index.html": {
-   "sha256": "51461b5862c6f23eb0173176592f17f854abb5c5ed170b8e10c937fbc177ced3",
-   "size": 17085,
+   "sha256": "13738717445b166e71bc0cf6337e67ce76f049b61b47db00af5a81140ee7448f",
+   "size": 17153,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/app/index.html"
+   "repo": "releases/v0.10.1/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "c0e8f7307fb489bef7f973cd43d73f4d771e670e283f66e185ad17b461007081",
-   "size": 18426,
+   "sha256": "18dc5d1d61f6b575720959a21a4c47ebba3323ba0311a8d50ca348d1ec5c6863",
+   "size": 18638,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/docs/使用说明.md"
+   "repo": "releases/v0.10.1/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "b0467cd1f5668eb29ee53989b1be96b40677eb8b0acbb6b1b5f0abc014cab961",
-   "size": 16672,
+   "sha256": "3b61c7121ab0305824b384961bc8165207d1e648c9268071f2db1d4af2bf66bb",
+   "size": 17489,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/docs/版本记录.md"
+   "repo": "releases/v0.10.1/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
