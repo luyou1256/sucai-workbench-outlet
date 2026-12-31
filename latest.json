@@ -1,7 +1,7 @@
 {
- "version": "0.17.2",
- "released": "2026-12-31",
- "notes": "v0.17.2：发货台账两行紧凑布局/话术设置5条随机轮换/每页20条分页与说明角标；扫码登录全自动检测+10分钟巡检与失效提醒；顶栏与自检统一淘宝/千牛登录状态；选择文件夹改用原生弹窗去掉蓝窗；启动器支持外置runtime兼容。",
+ "version": "0.17.3",
+ "released": "2027-01-01",
+ "notes": "v0.17.3：采集页新增「导入 CSV」按钮（自动识别商品链接列或商品 ID 列，兼容 UTF-8/GBK 与带引号字段，跳过表头去重后追加到链接框）；发版脚本支持从 Windows 凭据管理器自动读取 token。",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -10,10 +10,10 @@
    "repo": "releases/v0.10.0/files/.env.example"
   },
   "README.md": {
-   "sha256": "8149a879e6e0e11533039bb120807f1c09085d7acbec9bb27b2039503d11f8cc",
-   "size": 56355,
+   "sha256": "15e93701a98ebf8d10e84edae822116d5053955dbb72495c6626e30a05d177e3",
+   "size": 56881,
    "enc": "text",
-   "repo": "releases/v0.17.2/files/README.md"
+   "repo": "releases/v0.17.3/files/README.md"
   },
   "app/app.css": {
    "sha256": "475a986722eee7d01cc53cd678e9cdd8f59f822ad7a0be23fb92786a94e983b7",
@@ -22,10 +22,10 @@
    "repo": "releases/v0.17.2/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "f2ab7f721e893a234f0aab19a26e40889f9f0322b819397f8c32602bc2de7708",
-   "size": 157128,
+   "sha256": "f1aa6be591295a1390b5bb5c1530f94d795504c5182ba2909194e1923c826e73",
+   "size": 159826,
    "enc": "text",
-   "repo": "releases/v0.17.2/files/app/app.js"
+   "repo": "releases/v0.17.3/files/app/app.js"
   },
   "app/icon.ico": {
    "sha256": "fedd6e4a9e8fbf35c2e98a2c656185c22185dc7b430a0c57f60f1be9beab4f41",
@@ -34,22 +34,22 @@
    "repo": "releases/v0.16.1/files/app/icon.ico.b64"
   },
   "app/index.html": {
-   "sha256": "9ce36dd7c346bd5c75fc14908d4d211b4c3cff530ba8fc03129d053a88e9baf4",
-   "size": 25255,
+   "sha256": "040602f56ce91e9d64f9069b1b7ae3e4c15ad93b475f4e132b393fe7d43c55ee",
+   "size": 25913,
    "enc": "text",
-   "repo": "releases/v0.17.2/files/app/index.html"
+   "repo": "releases/v0.17.3/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "dd0784989e3eec9455230d96cce7cd4d7fd72f9421ea26c7e3b80d5ef82a1dda",
-   "size": 36602,
+   "sha256": "6724d1bc1faca1df683aee30d53899e93cb3a255a29b1900eda4ca3dda9eb2fb",
+   "size": 37178,
    "enc": "text",
-   "repo": "releases/v0.17.2/files/docs/使用说明.md"
+   "repo": "releases/v0.17.3/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "c56c20221bcf66aed934f1955e0b06736483d17fe26fca7f83d3567be38daad4",
-   "size": 57789,
+   "sha256": "a81fcf418131e970cce99311b40b5da93d17300397f82bf8bea8922f172e635c",
+   "size": 59498,
    "enc": "text",
-   "repo": "releases/v0.17.2/files/docs/版本记录.md"
+   "repo": "releases/v0.17.3/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
