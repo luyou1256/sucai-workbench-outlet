@@ -1,7 +1,7 @@
 {
- "version": "0.17.0",
+ "version": "0.17.2",
  "released": "2026-12-31",
- "notes": "v0.17.0：新增顶栏第5标签「发货台账」（本地/上家商品跳转、关键词搜货源、网盘链接与一键复制发货话术、提取码、补货状态、出单计数、多店铺与共享货源、导入导出备份；上架自动同步，不受清理页影响，台账数据不上传）。",
+ "notes": "v0.17.2：发货台账两行紧凑布局/话术设置5条随机轮换/每页20条分页与说明角标；扫码登录全自动检测+10分钟巡检与失效提醒；顶栏与自检统一淘宝/千牛登录状态；选择文件夹改用原生弹窗去掉蓝窗；启动器支持外置runtime兼容。",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -10,22 +10,22 @@
    "repo": "releases/v0.10.0/files/.env.example"
   },
   "README.md": {
-   "sha256": "f7e11c7fee39d5428ce25f2652b6ce6d3e44b9d23e0780cb008d6d9a3545b845",
-   "size": 55921,
+   "sha256": "8149a879e6e0e11533039bb120807f1c09085d7acbec9bb27b2039503d11f8cc",
+   "size": 56355,
    "enc": "text",
-   "repo": "releases/v0.17.0/files/README.md"
+   "repo": "releases/v0.17.2/files/README.md"
   },
   "app/app.css": {
-   "sha256": "83965714b9edccfe848637fbc14e8ea6b49ec178baee32bae7fa7a58fc00c359",
-   "size": 31389,
+   "sha256": "475a986722eee7d01cc53cd678e9cdd8f59f822ad7a0be23fb92786a94e983b7",
+   "size": 33282,
    "enc": "text",
-   "repo": "releases/v0.17.0/files/app/app.css"
+   "repo": "releases/v0.17.2/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "3293f4a3840d93ffe7695f80c48be01d9d4d2964dde9ed25770ac99458f7fc19",
-   "size": 143951,
+   "sha256": "f2ab7f721e893a234f0aab19a26e40889f9f0322b819397f8c32602bc2de7708",
+   "size": 157128,
    "enc": "text",
-   "repo": "releases/v0.17.0/files/app/app.js"
+   "repo": "releases/v0.17.2/files/app/app.js"
   },
   "app/icon.ico": {
    "sha256": "fedd6e4a9e8fbf35c2e98a2c656185c22185dc7b430a0c57f60f1be9beab4f41",
@@ -34,22 +34,22 @@
    "repo": "releases/v0.16.1/files/app/icon.ico.b64"
   },
   "app/index.html": {
-   "sha256": "dec49c47715f18be555c0d7f21d2e6284d9943b112951bc43d14b54c579ed0f8",
-   "size": 24194,
+   "sha256": "9ce36dd7c346bd5c75fc14908d4d211b4c3cff530ba8fc03129d053a88e9baf4",
+   "size": 25255,
    "enc": "text",
-   "repo": "releases/v0.17.0/files/app/index.html"
+   "repo": "releases/v0.17.2/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "74a5873fe753c3bdc273af01f9c3cc20229186108c1de7dd6b2960f2022f2bdb",
-   "size": 35253,
+   "sha256": "dd0784989e3eec9455230d96cce7cd4d7fd72f9421ea26c7e3b80d5ef82a1dda",
+   "size": 36602,
    "enc": "text",
-   "repo": "releases/v0.17.0/files/docs/使用说明.md"
+   "repo": "releases/v0.17.2/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "8a41390ea3c9cf130199395af9b35bdd94bb14fe3330a2a25f987b13d9705394",
-   "size": 50963,
+   "sha256": "c56c20221bcf66aed934f1955e0b06736483d17fe26fca7f83d3567be38daad4",
+   "size": 57789,
    "enc": "text",
-   "repo": "releases/v0.17.0/files/docs/版本记录.md"
+   "repo": "releases/v0.17.2/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -58,10 +58,10 @@
    "repo": "releases/v0.10.0/files/docs/阶段B方案.md"
   },
   "scripts/ai.py": {
-   "sha256": "de2fa9493e1b18905278eef0609e3ce49f7bfa173413dac266dffc5b06075f1d",
-   "size": 4832,
+   "sha256": "76a7cf84911b80faceb061eb94265e6c727491a4d553367fcc1fc8e02f55d519",
+   "size": 4862,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/scripts/ai.py"
+   "repo": "releases/v0.17.2/files/scripts/ai.py"
   },
   "scripts/analyze.py": {
    "sha256": "2b78235c1ca9f83008e85d335f19a1ee9762b43ea26684aed6349b48d8e64b0a",
@@ -130,10 +130,10 @@
    "repo": "releases/v0.16.0/files/scripts/gen_tpl.py"
   },
   "scripts/health.py": {
-   "sha256": "d8437438d3baed74c8b1575d36edd1b31885cf4b42dc7601f08252b1038d860a",
-   "size": 6193,
+   "sha256": "f67d0ab2f37f3b1a11a598a58f58e10db933f11ea4883886d3e6cda4efcffaec",
+   "size": 7064,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/scripts/health.py"
+   "repo": "releases/v0.17.2/files/scripts/health.py"
   },
   "scripts/imgedit.py": {
    "sha256": "8b5849a230eb6a143504b985254e19c87f6e747e7a54a3d21b1401e0b370b283",
@@ -154,16 +154,16 @@
    "repo": "releases/v0.15.0/files/scripts/layout.py"
   },
   "scripts/ledger.py": {
-   "sha256": "395f0ab03efcc4f2bd4d785a2bc1d7cb4d9e4427e764acec94b0979f052522bb",
-   "size": 20507,
+   "sha256": "80864e0f6a9a186a0cc639f0330c95303aaea0d5b3b90af606a312ed8837f8b9",
+   "size": 22398,
    "enc": "text",
-   "repo": "releases/v0.17.0/files/scripts/ledger.py"
+   "repo": "releases/v0.17.2/files/scripts/ledger.py"
   },
   "scripts/login.py": {
-   "sha256": "6021990c68244898138661e6f70df0e6a525de6ebec975f8969811df7053ea05",
-   "size": 4212,
+   "sha256": "b217233ba2e67a431f37f6156886c46f9af0bcfa665a1503d521e8c160dae438",
+   "size": 12454,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/scripts/login.py"
+   "repo": "releases/v0.17.2/files/scripts/login.py"
   },
   "scripts/main_extra.py": {
    "sha256": "9d2d8f9328a8aaeb6ed11a3b46ba8e005faae7f07cef27023014c44a00c2529a",
@@ -190,10 +190,10 @@
    "repo": "releases/v0.16.0/files/scripts/preview_cfg.py"
   },
   "scripts/projdir.py": {
-   "sha256": "75e53869b818e46b0dd5c4891f696e24bd219cb80956900fc92cfe798e52aa9d",
-   "size": 10520,
+   "sha256": "c1cfc4be256f77a6052e5a98ede3638980455c0af179af369497b2f95271a778",
+   "size": 13650,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/scripts/projdir.py"
+   "repo": "releases/v0.17.2/files/scripts/projdir.py"
   },
   "scripts/qn_publish.py": {
    "sha256": "0881d535002184f2ca198e470fe1d5ae91c272450b2700954ce52006e1db20b4",
@@ -214,16 +214,16 @@
    "repo": "releases/v0.15.0/files/scripts/root_cats.json"
   },
   "scripts/seller_login.py": {
-   "sha256": "2f92812265bbf30b0fe77ecc67c64ea106449c72552f742b7a19065975598f3c",
-   "size": 3134,
+   "sha256": "19dd476db3ec21d0565255cdb03de96cba55e8b0556364a2441bcf1f816c7396",
+   "size": 4646,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/scripts/seller_login.py"
+   "repo": "releases/v0.17.2/files/scripts/seller_login.py"
   },
   "scripts/serve.py": {
-   "sha256": "b9789d3e497ad95c2ecee6e06bc9ebea66d0f4ad9d4c6be356515b9829411309",
-   "size": 103323,
+   "sha256": "f0d0a613353c866570d209f176ca09ca89b88734743f2a0eb4e13d335cfe6a9b",
+   "size": 110919,
    "enc": "text",
-   "repo": "releases/v0.17.0/files/scripts/serve.py"
+   "repo": "releases/v0.17.2/files/scripts/serve.py"
   },
   "scripts/texts.py": {
    "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
@@ -244,10 +244,10 @@
    "repo": "releases/v0.16.3/files/scripts/updater.py"
   },
   "scripts/video_edit.py": {
-   "sha256": "7ab2c828a0bea5ed8c70bab5be27a7d53a65d52d9d5cb07acf5e6a6c14b8170e",
-   "size": 44517,
+   "sha256": "ba5b6177d761a2b084b136434522c94278964a4c99c1201d7f5d559a3e2c574f",
+   "size": 44588,
    "enc": "text",
-   "repo": "releases/v0.15.0/files/scripts/video_edit.py"
+   "repo": "releases/v0.17.2/files/scripts/video_edit.py"
   },
   "scripts/video_space.py": {
    "sha256": "d0df3d98dc64fda8e210bfe18249672dc19559f23c0c190137980869be3d9363",
@@ -274,16 +274,16 @@
    "repo": "releases/v0.10.0/files/shared/common.json"
   },
   "后台启动工作台.vbs": {
-   "sha256": "619382848e4d8268ee7b094cafb5d4f844cd2c6984ca5cc5ca068b2f6a4a94fb",
-   "size": 5656,
+   "sha256": "5c868fa4228bb683b910991f20b7def7e58bf37db09d80a79e90fb9e9a75fe91",
+   "size": 5978,
    "enc": "b64",
-   "repo": "releases/v0.16.2/files/后台启动工作台.vbs.b64"
+   "repo": "releases/v0.17.2/files/后台启动工作台.vbs.b64"
   },
   "启动工作台.bat": {
-   "sha256": "646dd411a81108fc3416a8f59e755dd9a186bf0b9ffc65b545dd1491d2551bcf",
-   "size": 822,
+   "sha256": "ec3fbe730677d22cd446c47b2a0d173f81524620d5e53fea991b9ef31af1add9",
+   "size": 951,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/启动工作台.bat"
+   "repo": "releases/v0.17.2/files/启动工作台.bat"
   }
  }
 }
