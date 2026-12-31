@@ -1,7 +1,7 @@
 {
- "version": "0.16.2",
+ "version": "0.16.3",
  "released": "2026-12-31",
- "notes": "v0.16.2 紧急修复：修复「后台启动工作台.vbs」在端口未开时误判服务已启动、直接打开浏览器导致 ERR_CONNECTION_REFUSED 的问题（改用 WinHttp 直连探活+先存整数再判断），VBS 改 UTF-16 编码避免中文路径乱码，服务就绪后再自动打开网页，全失败弹中文报错提示。",
+ "notes": "v0.16.3：全链路自检修复——改回未发布清旧ID蓝标与待补挂并防自动核对误标回、标题严格全等匹配防错绑、重发旧ID提醒、试看热区去序号兜底、回收站还原、新电脑自动生成桌面快捷方式、更新器重启脱离Job、README与版本记录同步",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -10,10 +10,10 @@
    "repo": "releases/v0.10.0/files/.env.example"
   },
   "README.md": {
-   "sha256": "f0404d405952275f66d5b2ec1295463119f8e6fd3dace65b9de1b37de4ae5e8e",
-   "size": 54520,
+   "sha256": "57f8b768bc7c49913bc18e6ca0c758799822c089f3c8957bc6cbe23d3c506774",
+   "size": 55575,
    "enc": "text",
-   "repo": "releases/v0.16.1/files/README.md"
+   "repo": "releases/v0.16.3/files/README.md"
   },
   "app/app.css": {
    "sha256": "7d5fe43f12235f8bc1371b1e14c3b04f65c3cd3e11a5e9a6a9422cdb06d65933",
@@ -22,10 +22,10 @@
    "repo": "releases/v0.16.1/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "cab2101a2ae6e6725bb367489a6f34413e1ab16212e1797b2e7511bc43ed3bbf",
-   "size": 123372,
+   "sha256": "c334b6d5c80fce18d99dcc03e6b3734af9d0c4e455fa81195b0344c889415a30",
+   "size": 125989,
    "enc": "text",
-   "repo": "releases/v0.16.1/files/app/app.js"
+   "repo": "releases/v0.16.3/files/app/app.js"
   },
   "app/icon.ico": {
    "sha256": "fedd6e4a9e8fbf35c2e98a2c656185c22185dc7b430a0c57f60f1be9beab4f41",
@@ -34,22 +34,22 @@
    "repo": "releases/v0.16.1/files/app/icon.ico.b64"
   },
   "app/index.html": {
-   "sha256": "a27302b852a95a286b8eeab76d2b8446fabad963c741a3dc016230495c6fc87c",
+   "sha256": "aa0d1879575accbeddbebf4f25a3fb20103dce57b73993ba13cfe8f614014c25",
    "size": 22129,
    "enc": "text",
-   "repo": "releases/v0.16.2/files/app/index.html"
+   "repo": "releases/v0.16.3/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "eba77da646104b4eeccf686de7ff669c4d3849a659af04414bc581d5ee8b6707",
-   "size": 30376,
+   "sha256": "4efd729112fbb6a788adaadf032761e8029790af2bcae4d6bbb52ce70e60dfbc",
+   "size": 33882,
    "enc": "text",
-   "repo": "releases/v0.16.2/files/docs/使用说明.md"
+   "repo": "releases/v0.16.3/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "f71b7bcb2341199d9a31675e6b9a45cb78c343b604bb3cf3ca8e6aed1211ec7b",
-   "size": 41460,
+   "sha256": "2051387320d9f0654f517d8a68481bf3db26b7bfeb2f0cf35e9e48a88f28a3e7",
+   "size": 47931,
    "enc": "text",
-   "repo": "releases/v0.16.2/files/docs/版本记录.md"
+   "repo": "releases/v0.16.3/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -98,6 +98,12 @@
    "size": 15789,
    "enc": "text",
    "repo": "releases/v0.16.0/files/scripts/config.py"
+  },
+  "scripts/ensure_shortcut.py": {
+   "sha256": "a642462ae5ee484b33bebf2ed3e079cd5d83d18747dd8f43c6be5fc913ef40c1",
+   "size": 5237,
+   "enc": "text",
+   "repo": "releases/v0.16.3/files/scripts/ensure_shortcut.py"
   },
   "scripts/extract.py": {
    "sha256": "c35dec31030ecef2b7aeafc2e485f42942659c4ca71c331615b12ce1a9eff071",
@@ -184,10 +190,10 @@
    "repo": "releases/v0.10.0/files/scripts/projdir.py"
   },
   "scripts/qn_publish.py": {
-   "sha256": "c2a58b2ef3b5620aca58c6b8df2cb2b8f9f6234498fc3e5802f37014eb7de1c0",
-   "size": 83755,
+   "sha256": "0881d535002184f2ca198e470fe1d5ae91c272450b2700954ce52006e1db20b4",
+   "size": 83669,
    "enc": "text",
-   "repo": "releases/v0.16.0/files/scripts/qn_publish.py"
+   "repo": "releases/v0.16.3/files/scripts/qn_publish.py"
   },
   "scripts/render.py": {
    "sha256": "e37b513606efa7716cfafd78c4587b0daac866e8f94497d610b2ccbcb61d2a6f",
@@ -208,10 +214,10 @@
    "repo": "releases/v0.10.0/files/scripts/seller_login.py"
   },
   "scripts/serve.py": {
-   "sha256": "6bfd5214bd74b99080517d26614580fc3c772992ed9ec2358ac248fc2077fa30",
-   "size": 92817,
+   "sha256": "dc69ac4955dde44fa9fb3f3ddcf67caeb9a78f79d8a9ea3ca97611151d8a5b14",
+   "size": 99781,
    "enc": "text",
-   "repo": "releases/v0.16.0/files/scripts/serve.py"
+   "repo": "releases/v0.16.3/files/scripts/serve.py"
   },
   "scripts/texts.py": {
    "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
@@ -226,10 +232,10 @@
    "repo": "releases/v0.11.0/files/scripts/tpl.py"
   },
   "scripts/updater.py": {
-   "sha256": "eea4ee3b835ae7c3e8c47b6a1096330487d2e5458c7d6fca35a5c940de8bdcfa",
-   "size": 15382,
+   "sha256": "8a3060f9e2a00dca850d28ea913bcc0067e843c3fd3665bb959e327a06d34d86",
+   "size": 15959,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/scripts/updater.py"
+   "repo": "releases/v0.16.3/files/scripts/updater.py"
   },
   "scripts/video_edit.py": {
    "sha256": "7ab2c828a0bea5ed8c70bab5be27a7d53a65d52d9d5cb07acf5e6a6c14b8170e",
