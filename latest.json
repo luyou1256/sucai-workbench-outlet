@@ -1,7 +1,7 @@
 {
- "version": "0.16.3",
+ "version": "0.17.0",
  "released": "2026-12-31",
- "notes": "v0.16.3：全链路自检修复——改回未发布清旧ID蓝标与待补挂并防自动核对误标回、标题严格全等匹配防错绑、重发旧ID提醒、试看热区去序号兜底、回收站还原、新电脑自动生成桌面快捷方式、更新器重启脱离Job、README与版本记录同步",
+ "notes": "v0.17.0：新增顶栏第5标签「发货台账」（本地/上家商品跳转、关键词搜货源、网盘链接与一键复制发货话术、提取码、补货状态、出单计数、多店铺与共享货源、导入导出备份；上架自动同步，不受清理页影响，台账数据不上传）。",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -10,22 +10,22 @@
    "repo": "releases/v0.10.0/files/.env.example"
   },
   "README.md": {
-   "sha256": "57f8b768bc7c49913bc18e6ca0c758799822c089f3c8957bc6cbe23d3c506774",
-   "size": 55575,
+   "sha256": "f7e11c7fee39d5428ce25f2652b6ce6d3e44b9d23e0780cb008d6d9a3545b845",
+   "size": 55921,
    "enc": "text",
-   "repo": "releases/v0.16.3/files/README.md"
+   "repo": "releases/v0.17.0/files/README.md"
   },
   "app/app.css": {
-   "sha256": "7d5fe43f12235f8bc1371b1e14c3b04f65c3cd3e11a5e9a6a9422cdb06d65933",
-   "size": 28038,
+   "sha256": "83965714b9edccfe848637fbc14e8ea6b49ec178baee32bae7fa7a58fc00c359",
+   "size": 31389,
    "enc": "text",
-   "repo": "releases/v0.16.1/files/app/app.css"
+   "repo": "releases/v0.17.0/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "c334b6d5c80fce18d99dcc03e6b3734af9d0c4e455fa81195b0344c889415a30",
-   "size": 125989,
+   "sha256": "3293f4a3840d93ffe7695f80c48be01d9d4d2964dde9ed25770ac99458f7fc19",
+   "size": 143951,
    "enc": "text",
-   "repo": "releases/v0.16.3/files/app/app.js"
+   "repo": "releases/v0.17.0/files/app/app.js"
   },
   "app/icon.ico": {
    "sha256": "fedd6e4a9e8fbf35c2e98a2c656185c22185dc7b430a0c57f60f1be9beab4f41",
@@ -34,22 +34,22 @@
    "repo": "releases/v0.16.1/files/app/icon.ico.b64"
   },
   "app/index.html": {
-   "sha256": "aa0d1879575accbeddbebf4f25a3fb20103dce57b73993ba13cfe8f614014c25",
-   "size": 22129,
+   "sha256": "dec49c47715f18be555c0d7f21d2e6284d9943b112951bc43d14b54c579ed0f8",
+   "size": 24194,
    "enc": "text",
-   "repo": "releases/v0.16.3/files/app/index.html"
+   "repo": "releases/v0.17.0/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "4efd729112fbb6a788adaadf032761e8029790af2bcae4d6bbb52ce70e60dfbc",
-   "size": 33882,
+   "sha256": "74a5873fe753c3bdc273af01f9c3cc20229186108c1de7dd6b2960f2022f2bdb",
+   "size": 35253,
    "enc": "text",
-   "repo": "releases/v0.16.3/files/docs/使用说明.md"
+   "repo": "releases/v0.17.0/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "2051387320d9f0654f517d8a68481bf3db26b7bfeb2f0cf35e9e48a88f28a3e7",
-   "size": 47931,
+   "sha256": "8a41390ea3c9cf130199395af9b35bdd94bb14fe3330a2a25f987b13d9705394",
+   "size": 50963,
    "enc": "text",
-   "repo": "releases/v0.16.3/files/docs/版本记录.md"
+   "repo": "releases/v0.17.0/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -153,6 +153,12 @@
    "enc": "text",
    "repo": "releases/v0.15.0/files/scripts/layout.py"
   },
+  "scripts/ledger.py": {
+   "sha256": "395f0ab03efcc4f2bd4d785a2bc1d7cb4d9e4427e764acec94b0979f052522bb",
+   "size": 20507,
+   "enc": "text",
+   "repo": "releases/v0.17.0/files/scripts/ledger.py"
+  },
   "scripts/login.py": {
    "sha256": "6021990c68244898138661e6f70df0e6a525de6ebec975f8969811df7053ea05",
    "size": 4212,
@@ -214,10 +220,10 @@
    "repo": "releases/v0.10.0/files/scripts/seller_login.py"
   },
   "scripts/serve.py": {
-   "sha256": "dc69ac4955dde44fa9fb3f3ddcf67caeb9a78f79d8a9ea3ca97611151d8a5b14",
-   "size": 99781,
+   "sha256": "b9789d3e497ad95c2ecee6e06bc9ebea66d0f4ad9d4c6be356515b9829411309",
+   "size": 103323,
    "enc": "text",
-   "repo": "releases/v0.16.3/files/scripts/serve.py"
+   "repo": "releases/v0.17.0/files/scripts/serve.py"
   },
   "scripts/texts.py": {
    "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
