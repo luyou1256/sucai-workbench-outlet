@@ -1,7 +1,7 @@
 {
- "version": "0.16.1",
+ "version": "0.16.2",
  "released": "2026-12-31",
- "notes": "v0.16.1：新增独立无窗口启动器「后台启动工作台.vbs」（脱离WorkBuddy运行，崩溃不受影响）；发布页增加未发布/已发布/全部分类与搜索，已发布可一键改回未发布重新上架；编辑页不再显示已发布商品；修复浅色模式水印文字框/下拉框看不清；放宽预览编辑三栏断点避免右侧面板被挤到下方。",
+ "notes": "v0.16.2 紧急修复：修复「后台启动工作台.vbs」在端口未开时误判服务已启动、直接打开浏览器导致 ERR_CONNECTION_REFUSED 的问题（改用 WinHttp 直连探活+先存整数再判断），VBS 改 UTF-16 编码避免中文路径乱码，服务就绪后再自动打开网页，全失败弹中文报错提示。",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -34,22 +34,22 @@
    "repo": "releases/v0.16.1/files/app/icon.ico.b64"
   },
   "app/index.html": {
-   "sha256": "62994e1324f4ee34ff6c2eb1a15cf783cb1dc71b90b3a53f7cd9a50a88ec5f40",
+   "sha256": "a27302b852a95a286b8eeab76d2b8446fabad963c741a3dc016230495c6fc87c",
    "size": 22129,
    "enc": "text",
-   "repo": "releases/v0.16.1/files/app/index.html"
+   "repo": "releases/v0.16.2/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "27e62d567146fb9bbc3aeb475af23a4e53df37fdd4539dace22bf5c3035e29dd",
+   "sha256": "eba77da646104b4eeccf686de7ff669c4d3849a659af04414bc581d5ee8b6707",
    "size": 30376,
    "enc": "text",
-   "repo": "releases/v0.16.1/files/docs/使用说明.md"
+   "repo": "releases/v0.16.2/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "34171d32e737fb1d87af5e5504d7001eb5f74fc3b0ea8764d744576c27b28344",
-   "size": 40314,
+   "sha256": "f71b7bcb2341199d9a31675e6b9a45cb78c343b604bb3cf3ca8e6aed1211ec7b",
+   "size": 41460,
    "enc": "text",
-   "repo": "releases/v0.16.1/files/docs/版本记录.md"
+   "repo": "releases/v0.16.2/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -262,10 +262,10 @@
    "repo": "releases/v0.10.0/files/shared/common.json"
   },
   "后台启动工作台.vbs": {
-   "sha256": "949f3fb2803ea925c79263ab962146261e25e0ed374671b9f0ba901c68e58854",
-   "size": 835,
+   "sha256": "619382848e4d8268ee7b094cafb5d4f844cd2c6984ca5cc5ca068b2f6a4a94fb",
+   "size": 5656,
    "enc": "b64",
-   "repo": "releases/v0.16.1/files/后台启动工作台.vbs.b64"
+   "repo": "releases/v0.16.2/files/后台启动工作台.vbs.b64"
   },
   "启动工作台.bat": {
    "sha256": "646dd411a81108fc3416a8f59e755dd9a186bf0b9ffc65b545dd1491d2551bcf",
