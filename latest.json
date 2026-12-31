@@ -1,7 +1,7 @@
 {
- "version": "0.16.0",
+ "version": "0.16.1",
  "released": "2026-12-31",
- "notes": "v0.16.0：新增中国红/清新绿/古风水墨3套全套模板（主图5张+详情+专属水印+智能匹配）；试看热点卡改为跟随各模板风格独立设计，含版本名/说明/时长/清晰度且多图可区分，预览编辑点试看图即可改文案重出；修复自动上架试看热点错位贴图与热区写死问题（按manifest实测坐标写入）",
+ "notes": "v0.16.1：新增独立无窗口启动器「后台启动工作台.vbs」（脱离WorkBuddy运行，崩溃不受影响）；发布页增加未发布/已发布/全部分类与搜索，已发布可一键改回未发布重新上架；编辑页不再显示已发布商品；修复浅色模式水印文字框/下拉框看不清；放宽预览编辑三栏断点避免右侧面板被挤到下方。",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -10,40 +10,46 @@
    "repo": "releases/v0.10.0/files/.env.example"
   },
   "README.md": {
-   "sha256": "a623b13e643f1dfdd96c80ad45babe0a912105b08fd5e8c3c984533a43a0319e",
-   "size": 54022,
+   "sha256": "f0404d405952275f66d5b2ec1295463119f8e6fd3dace65b9de1b37de4ae5e8e",
+   "size": 54520,
    "enc": "text",
-   "repo": "releases/v0.10.0/files/README.md"
+   "repo": "releases/v0.16.1/files/README.md"
   },
   "app/app.css": {
-   "sha256": "72d184419a91ec0c89ae03241043bb7d643d2b8e418f5274fa4232c479670103",
-   "size": 27630,
+   "sha256": "7d5fe43f12235f8bc1371b1e14c3b04f65c3cd3e11a5e9a6a9422cdb06d65933",
+   "size": 28038,
    "enc": "text",
-   "repo": "releases/v0.15.1/files/app/app.css"
+   "repo": "releases/v0.16.1/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "61d4fa5dfc38a4363550b1ea9e1d31ed92a3fa58fb84abe2412a31e6b4033f9d",
-   "size": 119667,
+   "sha256": "cab2101a2ae6e6725bb367489a6f34413e1ab16212e1797b2e7511bc43ed3bbf",
+   "size": 123372,
    "enc": "text",
-   "repo": "releases/v0.16.0/files/app/app.js"
+   "repo": "releases/v0.16.1/files/app/app.js"
+  },
+  "app/icon.ico": {
+   "sha256": "fedd6e4a9e8fbf35c2e98a2c656185c22185dc7b430a0c57f60f1be9beab4f41",
+   "size": 37820,
+   "enc": "b64",
+   "repo": "releases/v0.16.1/files/app/icon.ico.b64"
   },
   "app/index.html": {
-   "sha256": "86ff875316beb9eda0d39a4c4c7cfb0526fb33b9a0955b81e974aabcd4143ee1",
-   "size": 21668,
+   "sha256": "62994e1324f4ee34ff6c2eb1a15cf783cb1dc71b90b3a53f7cd9a50a88ec5f40",
+   "size": 22129,
    "enc": "text",
-   "repo": "releases/v0.16.0/files/app/index.html"
+   "repo": "releases/v0.16.1/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "f2ba48db66ff3414b812e3ee5e460c19fa2e237966987a7b27bcff16307fca5d",
-   "size": 29803,
+   "sha256": "27e62d567146fb9bbc3aeb475af23a4e53df37fdd4539dace22bf5c3035e29dd",
+   "size": 30376,
    "enc": "text",
-   "repo": "releases/v0.16.0/files/docs/使用说明.md"
+   "repo": "releases/v0.16.1/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "f37d89dd12701947cc51f0a163df539a8f4abc414b106808f0e018de62fdf45f",
-   "size": 38341,
+   "sha256": "34171d32e737fb1d87af5e5504d7001eb5f74fc3b0ea8764d744576c27b28344",
+   "size": 40314,
    "enc": "text",
-   "repo": "releases/v0.16.0/files/docs/版本记录.md"
+   "repo": "releases/v0.16.1/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -244,16 +250,22 @@
    "repo": "releases/v0.16.0/files/scripts/watermark.py"
   },
   "scripts/workbench_template.html": {
-   "sha256": "9cc8de8bc37087a95e6c7cf7c71587d822a1eafce4f47dfae215f308aa739b49",
-   "size": 150020,
+   "sha256": "0f3ec1e36660320b84f563130a6eab7603481827536b3660579d66ff7ad1a3b5",
+   "size": 150053,
    "enc": "text",
-   "repo": "releases/v0.16.0/files/scripts/workbench_template.html"
+   "repo": "releases/v0.16.1/files/scripts/workbench_template.html"
   },
   "shared/common.json": {
    "sha256": "180c3b46cb968c6ba5a8f3db0708f04b3dc0ceb521d7d360467d953e45471d7f",
    "size": 759,
    "enc": "text",
    "repo": "releases/v0.10.0/files/shared/common.json"
+  },
+  "后台启动工作台.vbs": {
+   "sha256": "949f3fb2803ea925c79263ab962146261e25e0ed374671b9f0ba901c68e58854",
+   "size": 835,
+   "enc": "b64",
+   "repo": "releases/v0.16.1/files/后台启动工作台.vbs.b64"
   },
   "启动工作台.bat": {
    "sha256": "646dd411a81108fc3416a8f59e755dd9a186bf0b9ffc65b545dd1491d2551bcf",
