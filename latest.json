@@ -1,0 +1,265 @@
+{
+ "version": "0.17.9",
+ "released": "2027-01-01",
+ "notes": "",
+ "files": {
+  ".env.example": {
+   "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
+   "size": 305,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/.env.example"
+  },
+  "app/app.css": {
+   "sha256": "2b4cbf68ad20bf695fa3b115dbdcfe2ce75728e1f7c9acb97eb82903daf31b54",
+   "size": 34103,
+   "enc": "text",
+   "repo": "releases/v0.17.4/files/app/app.css"
+  },
+  "app/app.js": {
+   "sha256": "05e2217d75befad154b83d2cb0a1fd3bc6d0899b0f2a5e9e60a8ec620c55c229",
+   "size": 168636,
+   "enc": "text",
+   "repo": "releases/v0.17.9/files/app/app.js"
+  },
+  "app/icon.ico": {
+   "sha256": "fedd6e4a9e8fbf35c2e98a2c656185c22185dc7b430a0c57f60f1be9beab4f41",
+   "size": 37820,
+   "enc": "b64",
+   "repo": "releases/v0.16.1/files/app/icon.ico.b64"
+  },
+  "app/index.html": {
+   "sha256": "c95820a53af97fadd3cf128a2e551210622ded56444a40e353dd853e8bedcab4",
+   "size": 26046,
+   "enc": "text",
+   "repo": "releases/v0.17.9/files/app/index.html"
+  },
+  "scripts/ai.py": {
+   "sha256": "76a7cf84911b80faceb061eb94265e6c727491a4d553367fcc1fc8e02f55d519",
+   "size": 4862,
+   "enc": "text",
+   "repo": "releases/v0.17.2/files/scripts/ai.py"
+  },
+  "scripts/analyze.py": {
+   "sha256": "2b78235c1ca9f83008e85d335f19a1ee9762b43ea26684aed6349b48d8e64b0a",
+   "size": 6384,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/analyze.py"
+  },
+  "scripts/build.py": {
+   "sha256": "cce7a448058c4ba91152e7e3b3038afc6d073e57d6bfea67c0f629288445505a",
+   "size": 14917,
+   "enc": "text",
+   "repo": "releases/v0.14.0/files/scripts/build.py"
+  },
+  "scripts/build_workbench.py": {
+   "sha256": "39921cc0dedd38826727ed48ca37269cde7dfae24d073751ed3d4e4873b1ab08",
+   "size": 29711,
+   "enc": "text",
+   "repo": "releases/v0.16.0/files/scripts/build_workbench.py"
+  },
+  "scripts/cat_map.py": {
+   "sha256": "9227a56ccb6d23b4f8e9b462e588372a178f323a7763b1956740c3887a7483b0",
+   "size": 1338,
+   "enc": "text",
+   "repo": "releases/v0.15.0/files/scripts/cat_map.py"
+  },
+  "scripts/collect.py": {
+   "sha256": "028a839324b0269a270456af4185462cccfc90050ab5542337f3fd6ae5e36f5b",
+   "size": 8217,
+   "enc": "text",
+   "repo": "releases/v0.15.0/files/scripts/collect.py"
+  },
+  "scripts/config.py": {
+   "sha256": "061ce538665941412c0054380de0e8d6cbeb42eebacc330e86e0c27fb35626cf",
+   "size": 15789,
+   "enc": "text",
+   "repo": "releases/v0.16.0/files/scripts/config.py"
+  },
+  "scripts/ensure_shortcut.py": {
+   "sha256": "a642462ae5ee484b33bebf2ed3e079cd5d83d18747dd8f43c6be5fc913ef40c1",
+   "size": 5237,
+   "enc": "text",
+   "repo": "releases/v0.16.3/files/scripts/ensure_shortcut.py"
+  },
+  "scripts/extract.py": {
+   "sha256": "c35dec31030ecef2b7aeafc2e485f42942659c4ca71c331615b12ce1a9eff071",
+   "size": 7579,
+   "enc": "text",
+   "repo": "releases/v0.15.0/files/scripts/extract.py"
+  },
+  "scripts/extract_videos.py": {
+   "sha256": "d054984aa592163b26b1eb4d4abefe7617d4d633ce20d42e4d25e382a1372e87",
+   "size": 3393,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/extract_videos.py"
+  },
+  "scripts/gen_content.py": {
+   "sha256": "7745143f4d2885f459867dacd3d855e1d12ae7379ea887f2e66c91fc202106e3",
+   "size": 33850,
+   "enc": "text",
+   "repo": "releases/v0.11.0/files/scripts/gen_content.py"
+  },
+  "scripts/gen_tpl.py": {
+   "sha256": "15793942f519cdb1a4ace17e7e6d125bda55c9e9f92fbf4ccefeb96bc4462f7f",
+   "size": 28412,
+   "enc": "text",
+   "repo": "releases/v0.16.0/files/scripts/gen_tpl.py"
+  },
+  "scripts/health.py": {
+   "sha256": "f67d0ab2f37f3b1a11a598a58f58e10db933f11ea4883886d3e6cda4efcffaec",
+   "size": 7064,
+   "enc": "text",
+   "repo": "releases/v0.17.2/files/scripts/health.py"
+  },
+  "scripts/imgedit.py": {
+   "sha256": "8b5849a230eb6a143504b985254e19c87f6e747e7a54a3d21b1401e0b370b283",
+   "size": 5843,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/imgedit.py"
+  },
+  "scripts/jobs.py": {
+   "sha256": "f8a98af62d1d5253098b7ccbf3a691159fdbc4b475abe54ea1754cc9f88d3291",
+   "size": 25569,
+   "enc": "text",
+   "repo": "releases/v0.17.4/files/scripts/jobs.py"
+  },
+  "scripts/layout.py": {
+   "sha256": "325ac4212d615c44aaaca7217517bd6659758cd27fee1274afec71f9a8815bc8",
+   "size": 20718,
+   "enc": "text",
+   "repo": "releases/v0.15.0/files/scripts/layout.py"
+  },
+  "scripts/ledger.py": {
+   "sha256": "80864e0f6a9a186a0cc639f0330c95303aaea0d5b3b90af606a312ed8837f8b9",
+   "size": 22398,
+   "enc": "text",
+   "repo": "releases/v0.17.2/files/scripts/ledger.py"
+  },
+  "scripts/login.py": {
+   "sha256": "5e529ef321b7edffdb1cf4cb549da1c59d4ca6df01fabf35328c1cf9b4e19904",
+   "size": 27707,
+   "enc": "text",
+   "repo": "releases/v0.17.8/files/scripts/login.py"
+  },
+  "scripts/main_extra.py": {
+   "sha256": "9d2d8f9328a8aaeb6ed11a3b46ba8e005faae7f07cef27023014c44a00c2529a",
+   "size": 21757,
+   "enc": "text",
+   "repo": "releases/v0.16.0/files/scripts/main_extra.py"
+  },
+  "scripts/migrate_products.py": {
+   "sha256": "f62efaf8bf95a724b1621258bd57d2a535b819d7a112b3f20b6db19af11583bc",
+   "size": 1396,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/migrate_products.py"
+  },
+  "scripts/paths.py": {
+   "sha256": "2959ab168c62f66abb56f05533bb773784391137b14659adbd7b9b506897d877",
+   "size": 5009,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/paths.py"
+  },
+  "scripts/preview_cfg.py": {
+   "sha256": "71a45111bf23b8a1a50416d3fc7ba18176cb2c1c5664f135ab2699a047c09480",
+   "size": 14087,
+   "enc": "text",
+   "repo": "releases/v0.16.0/files/scripts/preview_cfg.py"
+  },
+  "scripts/projdir.py": {
+   "sha256": "c1cfc4be256f77a6052e5a98ede3638980455c0af179af369497b2f95271a778",
+   "size": 13650,
+   "enc": "text",
+   "repo": "releases/v0.17.2/files/scripts/projdir.py"
+  },
+  "scripts/qn_publish.py": {
+   "sha256": "0881d535002184f2ca198e470fe1d5ae91c272450b2700954ce52006e1db20b4",
+   "size": 83669,
+   "enc": "text",
+   "repo": "releases/v0.16.3/files/scripts/qn_publish.py"
+  },
+  "scripts/render.py": {
+   "sha256": "e37b513606efa7716cfafd78c4587b0daac866e8f94497d610b2ccbcb61d2a6f",
+   "size": 105854,
+   "enc": "text",
+   "repo": "releases/v0.16.0/files/scripts/render.py"
+  },
+  "scripts/root_cats.json": {
+   "sha256": "a5720b0cbe13f94ddb236aa2599fc3c65587202024ca756dbe217d0faec2f793",
+   "size": 7147,
+   "enc": "text",
+   "repo": "releases/v0.15.0/files/scripts/root_cats.json"
+  },
+  "scripts/seller_login.py": {
+   "sha256": "19dd476db3ec21d0565255cdb03de96cba55e8b0556364a2441bcf1f816c7396",
+   "size": 4646,
+   "enc": "text",
+   "repo": "releases/v0.17.2/files/scripts/seller_login.py"
+  },
+  "scripts/serve.py": {
+   "sha256": "a617d6456e4b9a4183d41d3358905707e26c8785576871e5c6a69215637af3ce",
+   "size": 120793,
+   "enc": "text",
+   "repo": "releases/v0.17.9/files/scripts/serve.py"
+  },
+  "scripts/texts.py": {
+   "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
+   "size": 1630,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/scripts/texts.py"
+  },
+  "scripts/tpl.py": {
+   "sha256": "ada9413584196db58b63f28d783363898349fbffd8665a32cce9ff703e00d6ff",
+   "size": 3612,
+   "enc": "text",
+   "repo": "releases/v0.11.0/files/scripts/tpl.py"
+  },
+  "scripts/updater.py": {
+   "sha256": "e15ecdb5c1af4ab9e76d115d3019248bd3dea6572df1f4f30b6848ce5d47c755",
+   "size": 22058,
+   "enc": "text",
+   "repo": "releases/v0.17.4/files/scripts/updater.py"
+  },
+  "scripts/video_edit.py": {
+   "sha256": "ba5b6177d761a2b084b136434522c94278964a4c99c1201d7f5d559a3e2c574f",
+   "size": 44588,
+   "enc": "text",
+   "repo": "releases/v0.17.2/files/scripts/video_edit.py"
+  },
+  "scripts/video_space.py": {
+   "sha256": "d0df3d98dc64fda8e210bfe18249672dc19559f23c0c190137980869be3d9363",
+   "size": 22185,
+   "enc": "text",
+   "repo": "releases/v0.15.0/files/scripts/video_space.py"
+  },
+  "scripts/watermark.py": {
+   "sha256": "79139ac896b9c71561f50efad283689bf87f7ec1a6a713345d833931e45afcf5",
+   "size": 15339,
+   "enc": "text",
+   "repo": "releases/v0.16.0/files/scripts/watermark.py"
+  },
+  "scripts/workbench_template.html": {
+   "sha256": "0f3ec1e36660320b84f563130a6eab7603481827536b3660579d66ff7ad1a3b5",
+   "size": 150053,
+   "enc": "text",
+   "repo": "releases/v0.16.1/files/scripts/workbench_template.html"
+  },
+  "shared/common.json": {
+   "sha256": "180c3b46cb968c6ba5a8f3db0708f04b3dc0ceb521d7d360467d953e45471d7f",
+   "size": 759,
+   "enc": "text",
+   "repo": "releases/v0.10.0/files/shared/common.json"
+  },
+  "后台启动工作台.vbs": {
+   "sha256": "5c868fa4228bb683b910991f20b7def7e58bf37db09d80a79e90fb9e9a75fe91",
+   "size": 5978,
+   "enc": "b64",
+   "repo": "releases/v0.17.2/files/后台启动工作台.vbs.b64"
+  },
+  "启动工作台.bat": {
+   "sha256": "ec3fbe730677d22cd446c47b2a0d173f81524620d5e53fea991b9ef31af1add9",
+   "size": 951,
+   "enc": "text",
+   "repo": "releases/v0.17.2/files/启动工作台.bat"
+  }
+ }
+}
