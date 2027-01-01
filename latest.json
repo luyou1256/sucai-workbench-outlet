@@ -1,7 +1,7 @@
 {
- "version": "0.17.4",
+ "version": "0.17.5",
  "released": "2027-01-01",
- "notes": "v0.17.4：①采集页新增「待制作商品」列表（缩略图/标题/ID/采集时间、单件制作、勾选批量制作，标明已上架但本机无成品）；编辑页「待制作」筛选与制作按钮口径统一。②修复账号密码登录跳验证码时窗口被误判成功提前关闭的问题，支持多标签；窗口开着时按钮变为「找回登录窗口」（恢复最小化并置前），新增「关闭窗口」重开；修复设置内确认框被遮挡。③在线更新器支持私有仓库令牌（凭据管理器/github_token.txt/环境变量，兼容公开库匿名更新），令牌文件不上传不覆盖；新建仓库默认私有。",
+ "notes": "v0.17.5：修复账号密码登录进入图片验证码/滑块验证阶段、还没点完就被脚本提前关窗并误报「登录成功」的问题——要求所有标签页均离开登录/验证中间页、页面无可见验证码弹窗，连续稳定约 6 秒后用临时标签实测「我的淘宝」能正常进入才关窗，通不过则保留窗口继续操作。",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -22,10 +22,10 @@
    "repo": "releases/v0.17.4/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "39096c214d8f6341bb2199ca75f9608f90c89728c8d1f889d237653c16c7cb48",
-   "size": 164305,
+   "sha256": "714de95a284f8e64ccd34817aa5bc60084b879081a16b74c56fc6984c144450c",
+   "size": 164299,
    "enc": "text",
-   "repo": "releases/v0.17.4/files/app/app.js"
+   "repo": "releases/v0.17.5/files/app/app.js"
   },
   "app/icon.ico": {
    "sha256": "fedd6e4a9e8fbf35c2e98a2c656185c22185dc7b430a0c57f60f1be9beab4f41",
@@ -34,22 +34,22 @@
    "repo": "releases/v0.16.1/files/app/icon.ico.b64"
   },
   "app/index.html": {
-   "sha256": "306514a0c6892695002723ce13d4272e65afa0f8f4516dc0e259824953c74d89",
+   "sha256": "3d552b85e95dddf3fa3318ee6a0482fa07476a7a2a03d404ea467697a30e6ed9",
    "size": 26398,
    "enc": "text",
-   "repo": "releases/v0.17.4/files/app/index.html"
+   "repo": "releases/v0.17.5/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "8884413cd00c55f731638cdf55477a830be1104f0e71c2a9f042341d6c0c50c0",
+   "sha256": "3a88d6444203e3634dbfba8e13fa05dd5c164d244afc55ef2d78da1b22412075",
    "size": 38465,
    "enc": "text",
-   "repo": "releases/v0.17.4/files/docs/使用说明.md"
+   "repo": "releases/v0.17.5/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "8836869abcc6d97e0885388f5765e7a603dbe1af30baa9e86cd650498dd45771",
-   "size": 64342,
+   "sha256": "16293b33c542f89a52d82d5d9aad6c34761c47d61d55f88fdfcefb89fd067216",
+   "size": 67111,
    "enc": "text",
-   "repo": "releases/v0.17.4/files/docs/版本记录.md"
+   "repo": "releases/v0.17.5/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -160,10 +160,10 @@
    "repo": "releases/v0.17.2/files/scripts/ledger.py"
   },
   "scripts/login.py": {
-   "sha256": "06b94b23cebf4ed8d4c438a2507e9ff9a9ec220cb25669e5d38349713cae149d",
-   "size": 16549,
+   "sha256": "3145530c3bc6baa7fef1ae8913ef4914198d9871d7e1113bbcec0d36bf2ba9f3",
+   "size": 21264,
    "enc": "text",
-   "repo": "releases/v0.17.4/files/scripts/login.py"
+   "repo": "releases/v0.17.5/files/scripts/login.py"
   },
   "scripts/main_extra.py": {
    "sha256": "9d2d8f9328a8aaeb6ed11a3b46ba8e005faae7f07cef27023014c44a00c2529a",
