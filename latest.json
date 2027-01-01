@@ -1,7 +1,7 @@
 {
- "version": "0.17.7",
+ "version": "0.17.8",
  "released": "2027-01-01",
- "notes": "更正 my_itaobao 为合法电脑版落地页不再误拦截；针对密码+图片验证只拿临时会话（缺 unb、关窗即失效）新增自动免密快速进入升级正式 PC 会话，换不到保留窗口并记心跳日志",
+ "notes": "真实浏览器端到端自检修复登录状态不自动更新三大根因：关窗后嵌套 sync_playwright 事件循环冲突导致自动检测从未成功、/api/login/close 6秒强杀中断落盘、前端宽限期过短与关闭按钮停轮询；改为按落盘文件时间精准刷新",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -22,10 +22,10 @@
    "repo": "releases/v0.17.4/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "714de95a284f8e64ccd34817aa5bc60084b879081a16b74c56fc6984c144450c",
-   "size": 164299,
+   "sha256": "61450c47f88ecfcdf817ae3dce87876a97673727a258caa6fc3d02df8f22262f",
+   "size": 165197,
    "enc": "text",
-   "repo": "releases/v0.17.5/files/app/app.js"
+   "repo": "releases/v0.17.8/files/app/app.js"
   },
   "app/icon.ico": {
    "sha256": "fedd6e4a9e8fbf35c2e98a2c656185c22185dc7b430a0c57f60f1be9beab4f41",
@@ -34,22 +34,22 @@
    "repo": "releases/v0.16.1/files/app/icon.ico.b64"
   },
   "app/index.html": {
-   "sha256": "298e7ccc9eb9035ffabe165208a8151d410d26686e8956c38db167ed7eeac201",
+   "sha256": "6187a3f65dcf9becec83c6524c933cff3f64e8af527e978599bbd06bdbbfd26d",
    "size": 25969,
    "enc": "text",
-   "repo": "releases/v0.17.7/files/app/index.html"
+   "repo": "releases/v0.17.8/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "4adb073e6c157cca5eb779434a1c4aeeccff8896f6d555fa1f4f775e21b54980",
+   "sha256": "ce72e2fa210370da4aea56d3b6fba0cfbbde65ba93224955475713d23840b987",
    "size": 38510,
    "enc": "text",
-   "repo": "releases/v0.17.7/files/docs/使用说明.md"
+   "repo": "releases/v0.17.8/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "dc1b3b4d042ccf9c03f5d34fc8e73cede4ac443f8131ddf4cffacc9c3603766f",
-   "size": 71658,
+   "sha256": "1ed9155a31cd82156149544627e6611c0a0a6141bcd6e919aac88f0ce1a9a773",
+   "size": 74708,
    "enc": "text",
-   "repo": "releases/v0.17.7/files/docs/版本记录.md"
+   "repo": "releases/v0.17.8/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -160,10 +160,10 @@
    "repo": "releases/v0.17.2/files/scripts/ledger.py"
   },
   "scripts/login.py": {
-   "sha256": "87a73b95052dc4b04669d2a9768d4996e66b75df0d48f3cca405ee3eaa748243",
-   "size": 27437,
+   "sha256": "5e529ef321b7edffdb1cf4cb549da1c59d4ca6df01fabf35328c1cf9b4e19904",
+   "size": 27707,
    "enc": "text",
-   "repo": "releases/v0.17.7/files/scripts/login.py"
+   "repo": "releases/v0.17.8/files/scripts/login.py"
   },
   "scripts/main_extra.py": {
    "sha256": "9d2d8f9328a8aaeb6ed11a3b46ba8e005faae7f07cef27023014c44a00c2529a",
@@ -220,10 +220,10 @@
    "repo": "releases/v0.17.2/files/scripts/seller_login.py"
   },
   "scripts/serve.py": {
-   "sha256": "4d883f76503e178089f4bde0ab2c99b8a23db3e1ccfe244df21e96b9ae39fb48",
-   "size": 115367,
+   "sha256": "8fcef2bf696efff28390f51383a0e16caa997d6b5adb86926a496d4df2295e17",
+   "size": 116788,
    "enc": "text",
-   "repo": "releases/v0.17.6/files/scripts/serve.py"
+   "repo": "releases/v0.17.8/files/scripts/serve.py"
   },
   "scripts/texts.py": {
    "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
