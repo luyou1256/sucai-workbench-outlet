@@ -1,6 +1,6 @@
 {
  "version": "0.17.9",
- "released": "2027-01-01",
+ "released": "2027-01-02",
  "notes": "",
  "files": {
   ".env.example": {
@@ -8,6 +8,12 @@
    "size": 305,
    "enc": "text",
    "repo": "releases/v0.10.0/files/.env.example"
+  },
+  "README.md": {
+   "sha256": "15e93701a98ebf8d10e84edae822116d5053955dbb72495c6626e30a05d177e3",
+   "size": 56881,
+   "enc": "text",
+   "repo": "releases/v0.17.9/files/README.md"
   },
   "app/app.css": {
    "sha256": "2b4cbf68ad20bf695fa3b115dbdcfe2ce75728e1f7c9acb97eb82903daf31b54",
@@ -32,6 +38,24 @@
    "size": 26046,
    "enc": "text",
    "repo": "releases/v0.17.9/files/app/index.html"
+  },
+  "docs/使用说明.md": {
+   "sha256": "c067acea38eedc631ec6fd473b9ed77ca95856fd4518ace16cffc0f62b7500b9",
+   "size": 38705,
+   "enc": "text",
+   "repo": "releases/v0.17.9/files/docs/使用说明.md"
+  },
+  "docs/版本记录.md": {
+   "sha256": "78a606fd88ba8c302cf5d33acabc70949700d16e9d6d2379a4b64e2b069866b2",
+   "size": 77299,
+   "enc": "text",
+   "repo": "releases/v0.17.9/files/docs/版本记录.md"
+  },
+  "docs/阶段B方案.md": {
+   "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
+   "size": 6555,
+   "enc": "text",
+   "repo": "releases/v0.17.9/files/docs/阶段B方案.md"
   },
   "scripts/ai.py": {
    "sha256": "76a7cf84911b80faceb061eb94265e6c727491a4d553367fcc1fc8e02f55d519",
