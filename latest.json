@@ -1,7 +1,7 @@
 {
- "version": "0.17.5",
+ "version": "0.17.6",
  "released": "2027-01-01",
- "notes": "v0.17.5：修复账号密码登录进入图片验证码/滑块验证阶段、还没点完就被脚本提前关窗并误报「登录成功」的问题——要求所有标签页均离开登录/验证中间页、页面无可见验证码弹窗，连续稳定约 6 秒后用临时标签实测「我的淘宝」能正常进入才关窗，通不过则保留窗口继续操作。",
+ "notes": "修复账号密码登录落手机版 H5 假会话被误关窗、关窗后临时 Cookie 失效显示未登录：固定回电脑版我的淘宝、严格校验 unb+cookie2 与 PC 落地、无头检测去 Headless 标识并改独立子进程、补登录日志",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -34,22 +34,22 @@
    "repo": "releases/v0.16.1/files/app/icon.ico.b64"
   },
   "app/index.html": {
-   "sha256": "3d552b85e95dddf3fa3318ee6a0482fa07476a7a2a03d404ea467697a30e6ed9",
-   "size": 26398,
+   "sha256": "1839be044a1e33c0c695dee9cf03826ff2c3ad82573d738c3ddd29ddc3ba1ba7",
+   "size": 25969,
    "enc": "text",
-   "repo": "releases/v0.17.5/files/app/index.html"
+   "repo": "releases/v0.17.6/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "3a88d6444203e3634dbfba8e13fa05dd5c164d244afc55ef2d78da1b22412075",
-   "size": 38465,
+   "sha256": "6ed802023690642671e865d62f331db51102175e163dd28b53f3ecb34acf37d2",
+   "size": 38429,
    "enc": "text",
-   "repo": "releases/v0.17.5/files/docs/使用说明.md"
+   "repo": "releases/v0.17.6/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "16293b33c542f89a52d82d5d9aad6c34761c47d61d55f88fdfcefb89fd067216",
-   "size": 67111,
+   "sha256": "fdb364a62e57f4d1ab32dea0b110930ac2dc85d1c3309d6e30268e314405f5a4",
+   "size": 69310,
    "enc": "text",
-   "repo": "releases/v0.17.5/files/docs/版本记录.md"
+   "repo": "releases/v0.17.6/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -160,10 +160,10 @@
    "repo": "releases/v0.17.2/files/scripts/ledger.py"
   },
   "scripts/login.py": {
-   "sha256": "3145530c3bc6baa7fef1ae8913ef4914198d9871d7e1113bbcec0d36bf2ba9f3",
-   "size": 21264,
+   "sha256": "dc8b60d22880501856072a48023f6048d1bf748ace675fbf52419a2e4cf37e53",
+   "size": 23718,
    "enc": "text",
-   "repo": "releases/v0.17.5/files/scripts/login.py"
+   "repo": "releases/v0.17.6/files/scripts/login.py"
   },
   "scripts/main_extra.py": {
    "sha256": "9d2d8f9328a8aaeb6ed11a3b46ba8e005faae7f07cef27023014c44a00c2529a",
@@ -220,10 +220,10 @@
    "repo": "releases/v0.17.2/files/scripts/seller_login.py"
   },
   "scripts/serve.py": {
-   "sha256": "b75ee5cedeaaaa33f0cf485327a1148d1700030ee39b1b050898dd9d8b91a7c9",
-   "size": 112644,
+   "sha256": "4d883f76503e178089f4bde0ab2c99b8a23db3e1ccfe244df21e96b9ae39fb48",
+   "size": 115367,
    "enc": "text",
-   "repo": "releases/v0.17.4/files/scripts/serve.py"
+   "repo": "releases/v0.17.6/files/scripts/serve.py"
   },
   "scripts/texts.py": {
    "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
