@@ -1,7 +1,7 @@
 {
- "version": "0.17.6",
+ "version": "0.17.7",
  "released": "2027-01-01",
- "notes": "修复账号密码登录落手机版 H5 假会话被误关窗、关窗后临时 Cookie 失效显示未登录：固定回电脑版我的淘宝、严格校验 unb+cookie2 与 PC 落地、无头检测去 Headless 标识并改独立子进程、补登录日志",
+ "notes": "更正 my_itaobao 为合法电脑版落地页不再误拦截；针对密码+图片验证只拿临时会话（缺 unb、关窗即失效）新增自动免密快速进入升级正式 PC 会话，换不到保留窗口并记心跳日志",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -34,22 +34,22 @@
    "repo": "releases/v0.16.1/files/app/icon.ico.b64"
   },
   "app/index.html": {
-   "sha256": "1839be044a1e33c0c695dee9cf03826ff2c3ad82573d738c3ddd29ddc3ba1ba7",
+   "sha256": "298e7ccc9eb9035ffabe165208a8151d410d26686e8956c38db167ed7eeac201",
    "size": 25969,
    "enc": "text",
-   "repo": "releases/v0.17.6/files/app/index.html"
+   "repo": "releases/v0.17.7/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "6ed802023690642671e865d62f331db51102175e163dd28b53f3ecb34acf37d2",
-   "size": 38429,
+   "sha256": "4adb073e6c157cca5eb779434a1c4aeeccff8896f6d555fa1f4f775e21b54980",
+   "size": 38510,
    "enc": "text",
-   "repo": "releases/v0.17.6/files/docs/使用说明.md"
+   "repo": "releases/v0.17.7/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "fdb364a62e57f4d1ab32dea0b110930ac2dc85d1c3309d6e30268e314405f5a4",
-   "size": 69310,
+   "sha256": "dc1b3b4d042ccf9c03f5d34fc8e73cede4ac443f8131ddf4cffacc9c3603766f",
+   "size": 71658,
    "enc": "text",
-   "repo": "releases/v0.17.6/files/docs/版本记录.md"
+   "repo": "releases/v0.17.7/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -160,10 +160,10 @@
    "repo": "releases/v0.17.2/files/scripts/ledger.py"
   },
   "scripts/login.py": {
-   "sha256": "dc8b60d22880501856072a48023f6048d1bf748ace675fbf52419a2e4cf37e53",
-   "size": 23718,
+   "sha256": "87a73b95052dc4b04669d2a9768d4996e66b75df0d48f3cca405ee3eaa748243",
+   "size": 27437,
    "enc": "text",
-   "repo": "releases/v0.17.6/files/scripts/login.py"
+   "repo": "releases/v0.17.7/files/scripts/login.py"
   },
   "scripts/main_extra.py": {
    "sha256": "9d2d8f9328a8aaeb6ed11a3b46ba8e005faae7f07cef27023014c44a00c2529a",
