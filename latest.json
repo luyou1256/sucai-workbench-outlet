@@ -1,7 +1,7 @@
 {
- "version": "0.17.8",
+ "version": "0.17.9",
  "released": "2027-01-01",
- "notes": "真实浏览器端到端自检修复登录状态不自动更新三大根因：关窗后嵌套 sync_playwright 事件循环冲突导致自动检测从未成功、/api/login/close 6秒强杀中断落盘、前端宽限期过短与关闭按钮停轮询；改为按落盘文件时间精准刷新",
+ "notes": "采集页待制作商品新增「删除选中」与行内「删除」，二次确认后移入回收站可还原；带已标记上架记录时额外红字提醒",
  "files": {
   ".env.example": {
    "sha256": "f11c8a16427eb68df389ea14af9d4fc3de6c1d710ab4af9cdbb3d0965d4fd5ce",
@@ -22,10 +22,10 @@
    "repo": "releases/v0.17.4/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "61450c47f88ecfcdf817ae3dce87876a97673727a258caa6fc3d02df8f22262f",
-   "size": 165197,
+   "sha256": "05e2217d75befad154b83d2cb0a1fd3bc6d0899b0f2a5e9e60a8ec620c55c229",
+   "size": 168636,
    "enc": "text",
-   "repo": "releases/v0.17.8/files/app/app.js"
+   "repo": "releases/v0.17.9/files/app/app.js"
   },
   "app/icon.ico": {
    "sha256": "fedd6e4a9e8fbf35c2e98a2c656185c22185dc7b430a0c57f60f1be9beab4f41",
@@ -34,22 +34,22 @@
    "repo": "releases/v0.16.1/files/app/icon.ico.b64"
   },
   "app/index.html": {
-   "sha256": "6187a3f65dcf9becec83c6524c933cff3f64e8af527e978599bbd06bdbbfd26d",
-   "size": 25969,
+   "sha256": "c95820a53af97fadd3cf128a2e551210622ded56444a40e353dd853e8bedcab4",
+   "size": 26046,
    "enc": "text",
-   "repo": "releases/v0.17.8/files/app/index.html"
+   "repo": "releases/v0.17.9/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "ce72e2fa210370da4aea56d3b6fba0cfbbde65ba93224955475713d23840b987",
-   "size": 38510,
+   "sha256": "c067acea38eedc631ec6fd473b9ed77ca95856fd4518ace16cffc0f62b7500b9",
+   "size": 38705,
    "enc": "text",
-   "repo": "releases/v0.17.8/files/docs/使用说明.md"
+   "repo": "releases/v0.17.9/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "1ed9155a31cd82156149544627e6611c0a0a6141bcd6e919aac88f0ce1a9a773",
-   "size": 74708,
+   "sha256": "78a606fd88ba8c302cf5d33acabc70949700d16e9d6d2379a4b64e2b069866b2",
+   "size": 77299,
    "enc": "text",
-   "repo": "releases/v0.17.8/files/docs/版本记录.md"
+   "repo": "releases/v0.17.9/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -220,10 +220,10 @@
    "repo": "releases/v0.17.2/files/scripts/seller_login.py"
   },
   "scripts/serve.py": {
-   "sha256": "8fcef2bf696efff28390f51383a0e16caa997d6b5adb86926a496d4df2295e17",
-   "size": 116788,
+   "sha256": "a617d6456e4b9a4183d41d3358905707e26c8785576871e5c6a69215637af3ce",
+   "size": 120793,
    "enc": "text",
-   "repo": "releases/v0.17.8/files/scripts/serve.py"
+   "repo": "releases/v0.17.9/files/scripts/serve.py"
   },
   "scripts/texts.py": {
    "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
