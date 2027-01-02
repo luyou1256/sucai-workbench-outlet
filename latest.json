@@ -1,5 +1,5 @@
 {
- "version": "0.17.9",
+ "version": "0.17.10",
  "released": "2027-01-02",
  "notes": "",
  "files": {
@@ -16,16 +16,16 @@
    "repo": "releases/v0.17.9/files/README.md"
   },
   "app/app.css": {
-   "sha256": "2b4cbf68ad20bf695fa3b115dbdcfe2ce75728e1f7c9acb97eb82903daf31b54",
-   "size": 34103,
+   "sha256": "fdc4cfd4dcfd209e1b75ab4e693ce921cfa4968d7db7e0847f6cd02aa7d100b0",
+   "size": 34662,
    "enc": "text",
-   "repo": "releases/v0.17.4/files/app/app.css"
+   "repo": "releases/v0.17.10/files/app/app.css"
   },
   "app/app.js": {
-   "sha256": "05e2217d75befad154b83d2cb0a1fd3bc6d0899b0f2a5e9e60a8ec620c55c229",
-   "size": 168636,
+   "sha256": "21d4a08140afa6809dfc9f8e7d88a2bbd0c7af97e5f52f4ea577140b21368f62",
+   "size": 181767,
    "enc": "text",
-   "repo": "releases/v0.17.9/files/app/app.js"
+   "repo": "releases/v0.17.10/files/app/app.js"
   },
   "app/icon.ico": {
    "sha256": "fedd6e4a9e8fbf35c2e98a2c656185c22185dc7b430a0c57f60f1be9beab4f41",
@@ -34,22 +34,22 @@
    "repo": "releases/v0.16.1/files/app/icon.ico.b64"
   },
   "app/index.html": {
-   "sha256": "c95820a53af97fadd3cf128a2e551210622ded56444a40e353dd853e8bedcab4",
-   "size": 26046,
+   "sha256": "1d479fdc74eda9138ea88c4d737c309834a64d15f924589a14a8ac6385a70846",
+   "size": 27584,
    "enc": "text",
-   "repo": "releases/v0.17.9/files/app/index.html"
+   "repo": "releases/v0.17.10/files/app/index.html"
   },
   "docs/使用说明.md": {
-   "sha256": "c067acea38eedc631ec6fd473b9ed77ca95856fd4518ace16cffc0f62b7500b9",
-   "size": 38705,
+   "sha256": "b7bf1c43a2a90575ad7e372753072323587890c6e2eb25fa77a83ede08c007e0",
+   "size": 39486,
    "enc": "text",
-   "repo": "releases/v0.17.9/files/docs/使用说明.md"
+   "repo": "releases/v0.17.10/files/docs/使用说明.md"
   },
   "docs/版本记录.md": {
-   "sha256": "78a606fd88ba8c302cf5d33acabc70949700d16e9d6d2379a4b64e2b069866b2",
-   "size": 77299,
+   "sha256": "766e3c46b568f0a3d449088a360d44129bc85a13624d63a42418f75d356ff2ec",
+   "size": 81204,
    "enc": "text",
-   "repo": "releases/v0.17.9/files/docs/版本记录.md"
+   "repo": "releases/v0.17.10/files/docs/版本记录.md"
   },
   "docs/阶段B方案.md": {
    "sha256": "137e95c4d052bd1efebd9c02613e34b7b67c0747ccb888836fab4fbcd715df06",
@@ -94,10 +94,10 @@
    "repo": "releases/v0.15.0/files/scripts/collect.py"
   },
   "scripts/config.py": {
-   "sha256": "061ce538665941412c0054380de0e8d6cbeb42eebacc330e86e0c27fb35626cf",
-   "size": 15789,
+   "sha256": "02f29ec47ad15d5ae1f75e66997fb127155f3dd2cb9e3f2c7b792c0251f85b9b",
+   "size": 16151,
    "enc": "text",
-   "repo": "releases/v0.16.0/files/scripts/config.py"
+   "repo": "releases/v0.17.10/files/scripts/config.py"
   },
   "scripts/ensure_shortcut.py": {
    "sha256": "a642462ae5ee484b33bebf2ed3e079cd5d83d18747dd8f43c6be5fc913ef40c1",
@@ -142,10 +142,10 @@
    "repo": "releases/v0.10.0/files/scripts/imgedit.py"
   },
   "scripts/jobs.py": {
-   "sha256": "f8a98af62d1d5253098b7ccbf3a691159fdbc4b475abe54ea1754cc9f88d3291",
-   "size": 25569,
+   "sha256": "b2c747af395b4304b8868b3af7af2bfdf58b16963ac02533850e30af1a6086df",
+   "size": 28712,
    "enc": "text",
-   "repo": "releases/v0.17.4/files/scripts/jobs.py"
+   "repo": "releases/v0.17.10/files/scripts/jobs.py"
   },
   "scripts/layout.py": {
    "sha256": "325ac4212d615c44aaaca7217517bd6659758cd27fee1274afec71f9a8815bc8",
@@ -182,6 +182,12 @@
    "size": 5009,
    "enc": "text",
    "repo": "releases/v0.10.0/files/scripts/paths.py"
+  },
+  "scripts/pending_collect.py": {
+   "sha256": "5674fb5874218990bcfd3a2169d17df79fbd3d7c2083ddf71414442376944d8d",
+   "size": 5366,
+   "enc": "text",
+   "repo": "releases/v0.17.10/files/scripts/pending_collect.py"
   },
   "scripts/preview_cfg.py": {
    "sha256": "71a45111bf23b8a1a50416d3fc7ba18176cb2c1c5664f135ab2699a047c09480",
@@ -220,10 +226,10 @@
    "repo": "releases/v0.17.2/files/scripts/seller_login.py"
   },
   "scripts/serve.py": {
-   "sha256": "a617d6456e4b9a4183d41d3358905707e26c8785576871e5c6a69215637af3ce",
-   "size": 120793,
+   "sha256": "e484e6fe60fc94abf8269a97d194e47cfa10af26fde1cc4eb0a0d83694bac778",
+   "size": 123202,
    "enc": "text",
-   "repo": "releases/v0.17.9/files/scripts/serve.py"
+   "repo": "releases/v0.17.10/files/scripts/serve.py"
   },
   "scripts/texts.py": {
    "sha256": "f808b6a31c1a6d97112bb0b8e01e85e41d2afb4c7e465e7c9bc092e631b1ac54",
